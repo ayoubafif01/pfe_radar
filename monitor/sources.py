@@ -252,6 +252,35 @@ def fetch_recruitee(src, http: Http, ctx):
     return out
 
 
+# ----------------------------------------------------------------------------------------------- Workable (widget public)
+def fetch_workable(src, http: Http, ctx):
+    """API « widget » publique de Workable : celle qu'utilise la page apply.workable.com/<compte> de l'entreprise."""
+    data = http.get_json(f"https://apply.workable.com/api/v1/widget/accounts/{src['account']}", params={"details": "true"})
+    if not isinstance(data, dict) or "jobs" not in data:
+        raise SourceError("réponse Workable inattendue (clé « jobs » absente)")
+    out = []
+    for j in data["jobs"] or []:
+        code = str(j.get("shortcode") or j.get("code") or "")
+        url = j.get("url") or j.get("shortlink") or j.get("application_url") or \
+            (f"https://apply.workable.com/{src['account']}/j/{code}/" if code else "")
+        ext = code or re.sub(r"\W+", "_", url)[-60:]
+        if not ext or not url:
+            continue
+        locs = [x for x in (j.get("locations") or []) if isinstance(x, dict)]
+        place = ", ".join(dict.fromkeys(x for x in (j.get("city"), j.get("state") or j.get("region")) if x))
+        if not place and locs:
+            place = ", ".join(dict.fromkeys(x.get("city") or "" for x in locs if x.get("city")))
+        dept = j.get("department")
+        dept = ", ".join(dept) if isinstance(dept, list) else (dept or "")
+        out.append(make_offer(
+            src, ext, j.get("title", ""), url, location=place,
+            country=j.get("country") or (locs[0].get("country") if locs else "") or "",
+            published=parse_iso(j.get("published_on") or j.get("created_at")),
+            contract=j.get("employment_type") or "", description=html_to_text(j.get("description", "")),
+            department=dept))
+    return out
+
+
 # ----------------------------------------------------------------------------------------------- Adzuna (agrégateur, clé gratuite)
 def fetch_adzuna(src, http: Http, ctx):
     env = ctx.get("env", {})
@@ -328,6 +357,7 @@ CONNECTORS = {
     "ashby": (fetch_ashby, None),
     "teamtailor": (fetch_teamtailor, None),
     "recruitee": (fetch_recruitee, None),
+    "workable": (fetch_workable, None),
     "adzuna": (fetch_adzuna, None),
     "html": (fetch_html, None),
 }

@@ -1,7 +1,7 @@
 """Outil pour ajouter une entreprise : `python -m monitor.discover https://careers.exemple.com`.
 
 Il ouvre la page carrières, repère la plateforme de recrutement utilisée (Workday, SmartRecruiters, Lever,
-Greenhouse, Ashby, Teamtailor, Recruitee) et affiche le bloc à coller dans companies.yaml.
+Greenhouse, Ashby, Teamtailor, Recruitee, Workable) et affiche le bloc à coller dans companies.yaml.
 """
 from __future__ import annotations
 
@@ -25,8 +25,10 @@ PATTERNS = [
      lambda m: f"{{id: {m[1].lower()}, name: \"{m[1]}\", type: teamtailor, sub: {m[1]}}}"),
     ("recruitee", re.compile(r"https?://([\w-]+)\.recruitee\.com"),
      lambda m: f"{{id: {m[1].lower()}, name: \"{m[1]}\", type: recruitee, sub: {m[1]}}}"),
+    ("workable", re.compile(r"apply\.workable\.com/(?!j/|api/)([\w-]+)"),
+     lambda m: f"{{id: {m[1].lower()}, name: \"{m[1]}\", type: workable, account: {m[1]}}}"),
 ]
-UNSUPPORTED = {"workable": r"apply\.workable\.com/([\w-]+)", "personio": r"([\w-]+)\.jobs\.personio\.(?:de|com)",
+UNSUPPORTED = {"personio": r"([\w-]+)\.jobs\.personio\.(?:de|com)",
                "successfactors": r"successfactors\.(?:com|eu)", "taleo": r"taleo\.net", "welcome to the jungle": r"welcometothejungle\.com"}
 
 
