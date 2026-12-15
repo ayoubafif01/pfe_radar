@@ -3,3 +3,9 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .venv/
+banque_perso*.json
+signature*.png
+CV_*.tex
+CV_*.pdf
+Lettre_*.tex
+Lettre_*.pdf
