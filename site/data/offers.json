@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:43:29Z",
+ "generated_at": "2026-12-15T13:54:04Z",
  "offers": [
   {
    "closed_at": null,
@@ -525,25 +525,49 @@
   },
   {
    "closed_at": null,
-   "company": "Exotec (robotique d'entrepôt)",
-   "contract": "Contract",
-   "defense": "no",
-   "first_seen": "2026-12-15T13:43:29Z",
-   "fp": "7f0ec67739647bbd",
-   "id": "exotec:BFF98D9B17",
-   "location": "Lille, Hauts-de-France",
+   "company": "RTE",
+   "contract": "Full-time",
+   "defense": "yes",
+   "first_seen": "2026-12-15T13:54:04Z",
+   "fp": "67daaf3618a92809",
+   "id": "rte:744000160155860",
+   "location": "Villers-lès-Nancy, Grand Est",
    "notified_at": null,
-   "published": "2026-11-09T00:00:00Z",
+   "published": "2026-11-06T09:55:09Z",
    "score": 2,
-   "snippet": "Chez Exotec, nous mettons l’excellence technologique au service de la redéfinition des relations entre humains et robots. A travers le monde, nos solutions révolutionnent la façon dont nos client·e·s délivrent leurs produits aux personnes consommatrices finales. Nous contribuons au succès des plus grandes marques du co…",
-   "source": "exotec",
+   "snippet": "Donnez la bonne énergie à votre avenir, formez-vous avec RTE ! RTE est le gestionnaire du réseau français de transport d’électricité. En charge du plus grand réseau haute et très haute tension d’Europe, nous avons la responsabilité de garantir à plus de 67 millions de consommateurs, aux industries et aux distributeurs,…",
+   "source": "rte",
    "tags": [
-    "hardware",
-    "robotique"
+    "firmware",
+    "hardware"
    ],
-   "title": "Stage Achat - 2027",
-   "url": "https://apply.workable.com/j/BFF98D9B17",
+   "title": "Stage Technicien de maintenance - Projet captation 4G/5G F/H",
+   "url": "https://jobs.smartrecruiters.com/RTE1/744000160155860-stage-technicien-de-maintenance-projet-captation-4g-5g-f-h",
    "y2027": true
+  },
+  {
+   "closed_at": null,
+   "company": "Netatmo (Legrand)",
+   "contract": "Intern",
+   "defense": "no",
+   "first_seen": "2026-12-15T13:54:04Z",
+   "fp": "146676e35ce0c52b",
+   "id": "netatmo:744000159456965",
+   "location": "Boulogne-Billancourt, IDF",
+   "notified_at": null,
+   "published": "2026-11-03T17:28:36Z",
+   "score": 8,
+   "snippet": "Nous développons des appareils électroniques grand public connectés, à la fois révolutionnaires, intuitifs et esthétiquement soignés. Véritablement intelligents, nos produits innovants offrent une expérience fluide qui aide les utilisateurs à créer un foyer plus sûr, plus sain, plus confortable et plus respectueux de l…",
+   "source": "netatmo",
+   "tags": [
+    "firmware",
+    "embarqué",
+    "hardware",
+    "iot"
+   ],
+   "title": "Stage - Développement embarqué : Passerelle multiprotocole Zigbee/Thread",
+   "url": "https://jobs.smartrecruiters.com/Netatmo/744000159456965-stage-developpement-embarque-passerelle-multiprotocole-zigbee-thread-",
+   "y2027": false
   },
   {
    "closed_at": null,
@@ -566,50 +590,6 @@
    ],
    "title": "Stage - Hardware Robotics - 2027",
    "url": "https://apply.workable.com/j/0F2FD59603",
-   "y2027": true
-  },
-  {
-   "closed_at": null,
-   "company": "Exotec (robotique d'entrepôt)",
-   "contract": "Contract",
-   "defense": "no",
-   "first_seen": "2026-12-15T13:43:29Z",
-   "fp": "b38fcc79b3aac03e",
-   "id": "exotec:D7CB51D240",
-   "location": "Lille, Hauts-de-France",
-   "notified_at": null,
-   "published": "2026-10-09T00:00:00Z",
-   "score": 2,
-   "snippet": "Chez Exotec, nous mettons l’excellence technologique au service de la redéfinition des relations entre humains et robots. A travers le monde, nos solutions révolutionnent la façon dont nos client·e·s délivrent leurs produits aux personnes consommatrices finales. Nous contribuons au succès des plus grandes marques du co…",
-   "source": "exotec",
-   "tags": [
-    "hardware",
-    "robotique"
-   ],
-   "title": "Stage Data - 2027",
-   "url": "https://apply.workable.com/j/D7CB51D240",
-   "y2027": true
-  },
-  {
-   "closed_at": null,
-   "company": "Exotec (robotique d'entrepôt)",
-   "contract": "Contract",
-   "defense": "no",
-   "first_seen": "2026-12-15T13:43:29Z",
-   "fp": "f77525ebfab401d2",
-   "id": "exotec:85EBDA4D73",
-   "location": "Lille, Hauts-de-France",
-   "notified_at": null,
-   "published": "2026-10-09T00:00:00Z",
-   "score": 2,
-   "snippet": "Chez Exotec, nous mettons l’excellence technologique au service de la redéfinition des relations entre humains et robots. A travers le monde, nos solutions révolutionnent la façon dont nos client·e·s délivrent leurs produits aux personnes consommatrices finales. Nous contribuons au succès des plus grandes marques du co…",
-   "source": "exotec",
-   "tags": [
-    "hardware",
-    "robotique"
-   ],
-   "title": "Stage Quality, Methods and Industrials Operations - 2027",
-   "url": "https://apply.workable.com/j/85EBDA4D73",
    "y2027": true
   },
   {
@@ -678,28 +658,6 @@
    "title": "Stage Développement d'un simulateur multi-drones - 6 mois (PFE) H/F",
    "url": "https://delair.teamtailor.com/jobs/8518623-stage-developpement-d-un-simulateur-multi-drones-6-mois-pfe-h-f",
    "y2027": false
-  },
-  {
-   "closed_at": null,
-   "company": "Exotec (robotique d'entrepôt)",
-   "contract": "Contract",
-   "defense": "no",
-   "first_seen": "2026-12-15T13:43:29Z",
-   "fp": "ca2b9be9411be319",
-   "id": "exotec:9AEFC4365D",
-   "location": "Lille, Hauts-de-France",
-   "notified_at": null,
-   "published": "2026-10-08T00:00:00Z",
-   "score": 2,
-   "snippet": "Chez Exotec, nous mettons l’excellence technologique au service de la redéfinition des relations entre humains et robots. A travers le monde, nos solutions révolutionnent la façon dont nos client·e·s délivrent leurs produits aux personnes consommatrices finales. Nous contribuons au succès des plus grandes marques du co…",
-   "source": "exotec",
-   "tags": [
-    "hardware",
-    "robotique"
-   ],
-   "title": "Stage Finance - 2027",
-   "url": "https://apply.workable.com/j/9AEFC4365D",
-   "y2027": true
   },
   {
    "closed_at": null,
