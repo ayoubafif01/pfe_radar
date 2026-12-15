@@ -88,6 +88,8 @@ def run(cfg: dict, companies: dict, *, data_dir: Path, site_dir: Path, http: Htt
         t0 = time.monotonic()
         meta.setdefault(sid, {})["last_attempt"] = iso(now)
         fetch, enrich = CONNECTORS[src["type"]]
+        # seuil de pertinence : global (config.yaml), resserrable par source (`min_score` dans companies.yaml)
+        src_min = int(src.get("min_score", search.get("min_score", 2)))
         try:
             raw = fetch(src, http, ctx)
         except SourceSkipped as e:
@@ -104,6 +106,12 @@ def run(cfg: dict, companies: dict, *, data_dir: Path, site_dir: Path, http: Htt
                 oid = o["id"]
                 seen_raw.add(oid)
                 if oid in db:
+                    if db[oid].get("score", src_min) < src_min:
+                        # le seuil de cette source a été resserré depuis : on retire l'offre devenue hors-sujet
+                        fps.pop(db[oid].get("fp"), None)
+                        del db[oid]
+                        rejected[oid] = {"h": _hash(o["title"]), "ts": iso(now)}
+                        continue
                     kept_ids.add(oid)
                     db[oid]["closed_at"] = None
                     continue
@@ -130,7 +138,7 @@ def run(cfg: dict, companies: dict, *, data_dir: Path, site_dir: Path, http: Htt
                             continue
                 v = filters.evaluate(
                     o, company_defense=src.get("defense", "no"), default_france=bool(src.get("france", False)),
-                    min_score=int(search.get("min_score", 2)), require_france=bool(search.get("require_france", True)),
+                    min_score=src_min, require_france=bool(search.get("require_france", True)),
                     require_intern=bool(search.get("require_intern", True)), detailed=bool(o["description"]))
                 if not v.keep:
                     rejected[oid] = {"h": th, "ts": iso(now)}
