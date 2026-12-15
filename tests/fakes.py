@@ -124,6 +124,17 @@ RECRUITEE = {"offers": [
      "employment_type_code": "internship", "department": "Industrie"},
 ]}
 
+# ------------------------------------------------------------------------------------------------ Workable
+WORKABLE = {"name": "Exemple Robotics", "jobs": [
+    {"title": "Stage PFE - Ingénieur firmware robot (H/F)", "shortcode": "AB12CD34", "employment_type": "Full-time",
+     "url": "https://apply.workable.com/j/AB12CD34", "published_on": "2026-12-11", "created_at": "2026-12-11",
+     "country": "France", "city": "Lille", "state": "Hauts-de-France", "department": ["R&D"],
+     "description": "<p>Stage de fin d&#39;études : firmware C++ temps réel sur microcontrôleur, bus CAN.</p>",
+     "locations": [{"country": "France", "countryCode": "FR", "city": "Lille", "region": "Hauts-de-France", "hidden": False}]},
+    {"title": "Account Manager", "shortcode": "EF56GH78", "url": "https://apply.workable.com/j/EF56GH78",
+     "published_on": "2026-12-01", "locations": [{"country": "Japan", "city": "Tokyo"}], "department": "Sales"},
+]}
+
 # ------------------------------------------------------------------------------------------------ Adzuna
 ADZUNA = {"results": [
     {"id": "9001", "title": "Stage PFE Développement FPGA F/H", "redirect_url": "https://www.adzuna.fr/land/ad/9001", "created": "2026-12-14T07:00:00Z",

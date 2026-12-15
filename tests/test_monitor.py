@@ -165,6 +165,22 @@ def test_ashby_teamtailor_recruitee_adzuna():
     assert out[0]["company"] == "Safran Electronics & Defense"
 
 
+def test_workable():
+    src = {"id": "exotec", "type": "workable", "account": "exotec", "name": "Exotec"}
+    url = "https://apply.workable.com/api/v1/widget/accounts/exotec"
+    out = sources.fetch_workable(src, FakeHttp({("GET", url): fakes.WORKABLE}), {})
+    assert [o["id"] for o in out] == ["exotec:AB12CD34", "exotec:EF56GH78"]
+    first, second = out
+    assert first["location"] == "Lille, Hauts-de-France" and first["country"] == "France" and first["department"] == "R&D"
+    assert first["published"].day == 11 and "microcontrôleur" in first["description"] and first["url"].endswith("AB12CD34")
+    assert second["country"] == "Japan" and second["location"] == "Tokyo"      # lieu repris de `locations` quand `city` est absent
+    bare = {"jobs": [{"title": "Stage firmware", "shortcode": "ZZ99", "city": "Lille"}]}      # sans champ `url` : lien reconstruit
+    assert sources.fetch_workable(src, FakeHttp({("GET", url): bare}), {})[0]["url"] == "https://apply.workable.com/exotec/j/ZZ99/"
+    with pytest.raises(Exception) as e:
+        sources.fetch_workable(src, FakeHttp({("GET", url): {"unexpected": 1}}), {})
+    assert "Workable" in str(e.value)
+
+
 def test_html_source():
     page = '<a href="/jobs/1">Stage PFE firmware embarqué</a><a href="/about">À propos de nous</a><a href="/jobs/2">CDI Comptable</a>'
     out = sources.fetch_html({"id": "x", "type": "html", "name": "X", "url": "https://x.fr/carrieres"},
@@ -178,6 +194,9 @@ def test_discover_detects_platforms():
     assert names == {"lever", "workday"}
     blocks = dict(discover.detect(page))
     assert "tenant: nxp, wd: wd3, site: careers" in blocks["workday"]
+    wk = dict(discover.detect('<a href="https://apply.workable.com/exotec/">Carrières</a> <a href="https://apply.workable.com/j/AB12CD34">x</a>'))
+    assert "type: workable, account: exotec" in wk["workable"]
+    assert not discover.detect('<a href="https://apply.workable.com/j/AB12CD34">une seule offre</a>')
 
 
 # ============================================================================== passage complet
