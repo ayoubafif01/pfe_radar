@@ -1,0 +1,21 @@
+# Réglages NON secrets. Les mots de passe vont dans les secrets GitHub (voir README), jamais ici.
+
+user_agent: "pfe-radar/1.0 (alerte personnelle de stage ; lecture des flux publics)"
+
+search:
+  require_intern: true     # ne garder que les stages / PFE (pas les CDI, alternances seules)
+  require_france: true     # ne garder que les offres situées en France
+  min_score: 2             # seuil de pertinence domaine (titre = +3 par thème, description = +1) ; baisse à 1 pour élargir
+
+polling:
+  default_min_interval_minutes: 10   # intervalle minimal par source (le workflow tourne toutes les 15 min)
+  enrich_budget_per_run: 40          # nb max de pages « détail » ouvertes par passage (politesse envers les sites)
+
+notify:
+  enabled: true
+  include_defense: false             # false = pas de mail pour les offres de défense (elles restent dans le dashboard)
+  max_per_mail: 30
+  subject_prefix: "[PFE Radar]"
+
+retention_days_closed: 21            # une offre disparue de la page carrières reste visible 21 jours (grisée)
+heartbeat_minutes: 60                # le dashboard prouve que la surveillance tourne au moins toutes les 60 min

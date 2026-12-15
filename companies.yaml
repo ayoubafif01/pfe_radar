@@ -1,0 +1,52 @@
+# Sources surveillées. Chaque entrée = une page carrières réelle repérée sur le web (déc. 2026).
+# Le vrai test est le premier passage : le dashboard affiche pour CHAQUE source OK / erreur + le message exact.
+#
+# defense : "no"    -> civil
+#           "mixed" -> société civile ET défense : l'offre est classée « défense » seulement si son texte l'indique
+#           "yes"   -> activité défense : toutes ses offres sont étiquetées défense (cachées par défaut)
+# france  : true    -> toutes les offres sont en France même si le lieu est vide
+# Ajouter une entreprise : `python -m monitor.discover https://careers.exemple.com` te donne le bloc à coller.
+
+sources:
+  # ---------------------------------------------------------------- Workday (grands groupes)
+  - {id: nxp,      name: "NXP Semiconductors", type: workday, tenant: nxp,      wd: wd3, site: careers,               queries: [stage, intern], defense: "no"}
+  - {id: airbus,   name: "Airbus",             type: workday, tenant: ag,       wd: wd3, site: Airbus,                queries: [stage],         defense: "mixed", max_pages: 15}
+  - {id: cadence,  name: "Cadence",            type: workday, tenant: cadence,  wd: wd1, site: External_Careers,       queries: [stage, intern], defense: "no"}
+  - {id: mks,      name: "MKS Instruments",    type: workday, tenant: mksinst,  wd: wd1, site: MKSCareersEMEA,         queries: [stage, intern], defense: "no"}
+  - {id: otis,     name: "Otis",               type: workday, tenant: otis,     wd: wd5, site: REC_Ext_Gateway,        queries: [stage],         defense: "no"}
+  - {id: valeo,    name: "Valeo",              type: workday, tenant: valeo,    wd: wd3, site: valeo_jobs,             queries: [stage],         defense: "no", max_pages: 15}
+  - {id: renault,  name: "Renault Group",      type: workday, tenant: alliancewd, wd: wd3, site: renault-group-careers, queries: [stage],         defense: "no", max_pages: 15}
+
+  # ---------------------------------------------------------------- SmartRecruiters
+  - {id: alten,    name: "ALTEN",              type: smartrecruiters, company: ALTEN,           queries: [stage, "fin d'études"], defense: "mixed"}
+  - {id: bosch,    name: "Bosch",              type: smartrecruiters, company: BoschGroup,      queries: [stage],                  defense: "no"}
+  - {id: scalian,  name: "Scalian",            type: smartrecruiters, company: Scalian,         queries: [stage],                  defense: "mixed"}
+  - {id: sodern,   name: "Sodern (ArianeGroup)", type: smartrecruiters, company: SodernArianeGroup, queries: [stage],                defense: "mixed", france: true}
+  - {id: kickmaker, name: "Kickmaker",         type: smartrecruiters, company: Kickmaker,       queries: [stage],                  defense: "no", france: true}
+  - {id: rte,      name: "RTE",                type: smartrecruiters, company: RTE1,            queries: [stage],                  defense: "no", france: true}
+  - {id: netatmo,  name: "Netatmo (Legrand)",  type: smartrecruiters, company: Netatmo,         queries: [stage, intern],          defense: "no", france: true}
+
+  # ---------------------------------------------------------------- Lever / Ashby / Teamtailor / Recruitee (PME, start-ups)
+  - {id: verkor,   name: "Verkor",             type: lever,     site: verkor,   defense: "no", france: true}
+  - {id: kickmaker_lever, name: "Kickmaker (Lever)", type: lever, site: kickmaker, defense: "no", france: true}
+  - {id: ledger,   name: "Ledger",             type: ashby,     board: ledger,  defense: "no"}
+  - {id: rtone,    name: "Rtone",              type: teamtailor, sub: rtone,    defense: "no", france: true}
+  - {id: delair,   name: "Delair (drones)",    type: teamtailor, sub: delair,   defense: "mixed", france: true}
+  - {id: apside,   name: "Apside",             type: recruitee, sub: apside,    defense: "no", france: true}
+  - {id: hemeria,  name: "Hemeria",            type: recruitee, sub: hemeriagroup, defense: "mixed", france: true}
+  - {id: imt,      name: "Institut Mines-Télécom", type: recruitee, sub: institutminestelecom, defense: "no", france: true}
+
+  # ---------------------------------------------------------------- Agrégateur (facultatif : clé gratuite sur developer.adzuna.com)
+  # Couvre les entreprises sans flux public (Safran, Thales, STMicroelectronics, Schneider...). Sans clé, la source est « ignorée ».
+  - id: adzuna
+    name: "Adzuna (agrégateur)"
+    type: adzuna
+    min_interval_minutes: 120
+    defense: "mixed"
+    queries:
+      - "stage pfe systèmes embarqués"
+      - "stage fin d'études firmware"
+      - "stage pfe fpga"
+      - "stage pfe électronique"
+      - "stage pfe iot"
+      - "stage pfe robotique embarqué"
