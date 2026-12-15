@@ -48,6 +48,7 @@ jobs:
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
           DRY_RUN: ${{ inputs.dry_run }}
+          PYTHONUNBUFFERED: "1"
         run: |
           if [ "$DRY_RUN" = "true" ]; then
             python -m monitor.main --dry-run
