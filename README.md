@@ -7,7 +7,7 @@ Surveille les pages carrières d'entreprises françaises, repère les **stages d
 - **Aucune IA** : le tri se fait avec des règles de mots-clés lisibles dans `monitor/keywords.py`.
 - **Candidature** : un bouton sur chaque offre conseille lequel de tes CV utiliser, quels projets mettre en avant, et génère le CV et une trame de lettre en LaTeX (voir « Candidature » plus bas). Tout se passe dans ton navigateur.
 
-> **Ce que ça ne fait pas, volontairement :** surveiller « toutes » les entreprises de France (impossible : chacune a son site), ni scraper LinkedIn ou Indeed (interdit par leurs conditions, risque de blocage de ton compte). Le moniteur lit les **API et flux publics** des plateformes de recrutement que les entreprises utilisent (Workday, SmartRecruiters, Lever, Ashby, Teamtailor, Recruitee) et, en option, l'agrégateur Adzuna. Pour ajouter une entreprise, voir « Ajouter une entreprise » plus bas.
+> **Ce que ça ne fait pas, volontairement :** surveiller « toutes » les entreprises de France (impossible : chacune a son site), ni scraper LinkedIn ou Indeed (interdit par leurs conditions, risque de blocage de ton compte). Le moniteur lit les **API et flux publics** des plateformes de recrutement que les entreprises utilisent (Workday, SmartRecruiters, Lever, Ashby, Teamtailor, Recruitee, Workable) et, en option, l'agrégateur Adzuna. Pour ajouter une entreprise, voir « Ajouter une entreprise » plus bas.
 
 ---
 
@@ -92,6 +92,9 @@ Le bouton **Candidature** de chaque offre :
 
 Le format de la banque est montré par `tests/fixtures/banque_exemple.json` (données fictives). La logique est dans `site/candidature-engine.js` (testée par `node --test tests/candidature-engine.test.js`) et l'interface dans `site/candidature.js`.
 
+## LinkedIn
+Le moniteur ne lit **pas** LinkedIn : ses conditions d'utilisation interdisent les accès automatisés (ton compte risquerait d'être restreint) et son API d'offres est réservée à des partenaires agréés. Le dashboard propose à la place un panneau « Chercher sur LinkedIn » : des liens de recherche pré-remplis (France, plus récentes d'abord, période au choix) qui s'ouvrent dans ton navigateur, avec ton compte. Pour être prévenu automatiquement, crée aussi une alerte d'offres dans LinkedIn (Emploi → recherche → « Créer une alerte »). Le code est dans `site/linkedin.js` (testé par `node --test tests/linkedin.test.js`).
+
 ## Ajouter une entreprise
 
 ```bash
@@ -125,6 +128,6 @@ monitor/      moniteur Python (connecteurs, filtres, mail)
 site/         dashboard statique (+ site/data/*.json écrits par le moniteur) et module Candidature
 data/         mémoire du moniteur (offres vues, mails envoyés)
 config.yaml   réglages ; companies.yaml : sources surveillées
-tests/        tests Python (python -m pytest) et moteur de CV (node --test tests/candidature-engine.test.js)
+tests/        tests Python (python -m pytest), moteur de CV et liens LinkedIn (node --test tests/candidature-engine.test.js, node --test tests/linkedin.test.js)
 .github/      workflows : surveillance toutes les 15 min, tests
 ```
