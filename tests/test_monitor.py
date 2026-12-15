@@ -296,6 +296,17 @@ def test_offer_disappearing_is_closed_then_purged(tmp_path):
     assert not [o for o in offers_file(tmp_path) if o["source"] == "verkor"]
 
 
+def test_source_min_score_override_drops_known_weak_offers(tmp_path):
+    mail = FakeMailer()
+    do_run(tmp_path, FakeHttp(routes()), mail, NOW)
+    assert [o for o in offers_file(tmp_path) if o["source"] == "verkor"]
+    # seuil resserré pour cette source : ses offres déjà connues, devenues trop faibles, disparaissent
+    strict = {"sources": [dict(COMPANIES["sources"][0], min_score=99)]}
+    do_run(tmp_path, FakeHttp(routes()), mail, NOW + timedelta(minutes=15), companies=strict)
+    assert not [o for o in offers_file(tmp_path) if o["source"] == "verkor"]
+    assert [o for o in offers_file(tmp_path) if o["source"] == "alten"]  # les autres sources ne bougent pas
+
+
 def test_mail_failure_is_retried_next_run(tmp_path):
     bad, good = FakeMailer(fail=True), FakeMailer()
     res = do_run(tmp_path, FakeHttp(routes()), bad, NOW)
