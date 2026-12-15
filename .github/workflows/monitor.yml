@@ -1,0 +1,112 @@
+name: PFE Radar — surveillance
+
+on:
+  schedule:
+    # Toutes les 15 minutes (GitHub peut retarder l'exécution de quelques minutes)
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Simulation : tout lire, ne rien écrire, ne rien envoyer"
+        type: boolean
+        default: false
+
+# Un seul passage à la fois : évite deux commits simultanés sur data/ et site/data/
+concurrency:
+  group: pfe-radar-monitor
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    name: Surveiller les offres
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v7
+
+      - name: Installer Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Lancer le moniteur
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            python -m monitor.main --dry-run
+          else
+            python -m monitor.main
+          fi
+
+      - name: Enregistrer les nouveautés dans le dépôt
+        id: commit
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p data site/data
+          git add -A data site/data
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Rien de nouveau à enregistrer."
+          else
+            git commit -m "PFE Radar : mise à jour des offres"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  # Publication du dashboard sur GitHub Pages : seulement si la variable DEPLOY_PAGES vaut « true ».
+  # (Avec Vercel, ne pas créer cette variable : Vercel redéploie tout seul à chaque commit.)
+  deploy:
+    name: Publier le dashboard (GitHub Pages)
+    needs: monitor
+    if: >-
+      ${{ vars.DEPLOY_PAGES == 'true' && inputs.dry_run != true &&
+      (needs.monitor.outputs.changed == 'true' || github.event_name == 'workflow_dispatch') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - name: Récupérer la dernière version du dépôt
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Configurer Pages
+        uses: actions/configure-pages@v6
+
+      - name: Préparer le dossier du site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Déployer
+        id: deployment
+        uses: actions/deploy-pages@v5
