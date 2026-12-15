@@ -5,7 +5,7 @@ Surveille les pages carrières d'entreprises françaises, repère les **stages d
 - Tourne **toute seule, gratuitement, sans ton PC** : GitHub Actions lance le moniteur toutes les 15 minutes.
 - Le dashboard est une page statique (GitHub Pages ou Vercel).
 - **Aucune IA** : le tri se fait avec des règles de mots-clés lisibles dans `monitor/keywords.py`.
-- Étape 2 (CV et lettre personnalisés) : **pas encore faite**. Elle attend ton exemple LaTeX.
+- **Candidature** : un bouton sur chaque offre conseille lequel de tes CV utiliser, quels projets mettre en avant, et génère le CV et une trame de lettre en LaTeX (voir « Candidature » plus bas). Tout se passe dans ton navigateur.
 
 > **Ce que ça ne fait pas, volontairement :** surveiller « toutes » les entreprises de France (impossible : chacune a son site), ni scraper LinkedIn ou Indeed (interdit par leurs conditions, risque de blocage de ton compte). Le moniteur lit les **API et flux publics** des plateformes de recrutement que les entreprises utilisent (Workday, SmartRecruiters, Lever, Ashby, Teamtailor, Recruitee) et, en option, l'agrégateur Adzuna. Pour ajouter une entreprise, voir « Ajouter une entreprise » plus bas.
 
@@ -79,6 +79,19 @@ python -m monitor.main --dry-run     # tout lire, ne rien écrire, ne rien envoy
 - **J'ai postulé / Ignorer** : stockés dans **ton navigateur** seulement, pas sur le serveur.
 - Une offre qui disparaît de la page carrières reste visible 21 jours, grisée.
 
+## Candidature : CV et lettre par offre
+
+Le bouton **Candidature** de chaque offre :
+
+1. note l'offre pour chacun de tes CV (mots-clés trouvés dans le titre et l'extrait) et **conseille** le meilleur ;
+2. présélectionne tes expériences et projets les plus pertinents (les projets « brouillon » ne sont jamais cochés d'office) ;
+3. ajoute des compétences si l'offre les demande (ex. Vivado / Vitis pour une offre FPGA) ;
+4. génère le **CV en `.tex`** (téléchargement, ou « Ouvrir dans Overleaf » pour obtenir le PDF) et une **trame de lettre** avec entreprise, poste et référence remplis. Les parties à écrire à la main sont en rouge : `[À COMPLÉTER]`.
+
+**Confidentialité.** Le dépôt est public : il ne contient ni ton téléphone, ni ton e-mail, ni le texte de tes CV. Tu importes **une fois** un fichier `banque_perso.json` (panneau « Ma candidature »). Il est gardé dans le `localStorage` de ton navigateur, jamais envoyé à un serveur ni écrit dans GitHub. Seul le bouton « Ouvrir dans Overleaf » envoie un document à overleaf.com, quand tu cliques dessus. `tests/test_no_personal_data.py` échoue si un numéro, une adresse ou un fichier de banque réelle arrive dans le dépôt, et `.gitignore` bloque `banque_perso*.json`, `signature*.png`, `CV_*` et `Lettre_*`.
+
+Le format de la banque est montré par `tests/fixtures/banque_exemple.json` (données fictives). La logique est dans `site/candidature-engine.js` (testée par `node --test tests/candidature-engine.test.js`) et l'interface dans `site/candidature.js`.
+
 ## Ajouter une entreprise
 
 ```bash
@@ -109,9 +122,9 @@ L'outil détecte la plateforme et affiche un bloc à coller dans `companies.yaml
 
 ```
 monitor/      moniteur Python (connecteurs, filtres, mail)
-site/         dashboard statique (+ site/data/*.json écrits par le moniteur)
+site/         dashboard statique (+ site/data/*.json écrits par le moniteur) et module Candidature
 data/         mémoire du moniteur (offres vues, mails envoyés)
 config.yaml   réglages ; companies.yaml : sources surveillées
-tests/        46 tests (python -m pytest)
+tests/        tests Python (python -m pytest) et moteur de CV (node --test tests/candidature-engine.test.js)
 .github/      workflows : surveillance toutes les 15 min, tests
 ```
