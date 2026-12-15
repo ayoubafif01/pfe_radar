@@ -9,13 +9,13 @@
 
 sources:
   # ---------------------------------------------------------------- Workday (grands groupes)
-  - {id: nxp,      name: "NXP Semiconductors", type: workday, tenant: nxp,      wd: wd3, site: careers,               queries: [stage, intern], defense: "no"}
-  - {id: airbus,   name: "Airbus",             type: workday, tenant: ag,       wd: wd3, site: Airbus,                queries: [stage],         defense: "mixed", max_pages: 15}
-  - {id: cadence,  name: "Cadence",            type: workday, tenant: cadence,  wd: wd1, site: External_Careers,       queries: [stage, intern], defense: "no"}
-  - {id: mks,      name: "MKS Instruments",    type: workday, tenant: mksinst,  wd: wd1, site: MKSCareersEMEA,         queries: [stage, intern], defense: "no"}
-  - {id: otis,     name: "Otis",               type: workday, tenant: otis,     wd: wd5, site: REC_Ext_Gateway,        queries: [stage],         defense: "no"}
-  - {id: valeo,    name: "Valeo",              type: workday, tenant: valeo,    wd: wd3, site: valeo_jobs,             queries: [stage],         defense: "no", max_pages: 15}
-  - {id: renault,  name: "Renault Group",      type: workday, tenant: alliancewd, wd: wd3, site: renault-group-careers, queries: [stage],         defense: "no", max_pages: 15}
+  - {id: nxp,      name: "NXP Semiconductors", type: workday, tenant: nxp,      wd: wd3, site: careers,               queries: [stage, intern], defense: "no", min_interval_minutes: 30}
+  - {id: airbus,   name: "Airbus",             type: workday, tenant: ag,       wd: wd3, site: Airbus,                queries: [stage],         defense: "mixed", max_pages: 15, min_interval_minutes: 30}
+  - {id: cadence,  name: "Cadence",            type: workday, tenant: cadence,  wd: wd1, site: External_Careers,       queries: [stage, intern], defense: "no", min_interval_minutes: 30}
+  - {id: mks,      name: "MKS Instruments",    type: workday, tenant: mksinst,  wd: wd1, site: MKSCareersEMEA,         queries: [stage, intern], defense: "no", min_interval_minutes: 30}
+  - {id: otis,     name: "Otis",               type: workday, tenant: otis,     wd: wd5, site: REC_Ext_Gateway,        queries: [stage],         defense: "no", min_interval_minutes: 30}
+  - {id: valeo,    name: "Valeo",              type: workday, tenant: valeo,    wd: wd3, site: valeo_jobs,             queries: [stage],         defense: "no", max_pages: 15, min_interval_minutes: 30}
+  - {id: renault,  name: "Renault Group",      type: workday, tenant: alliancewd, wd: wd3, site: renault-group-careers, queries: [stage],         defense: "no", max_pages: 15, min_interval_minutes: 30}
 
   # ---------------------------------------------------------------- SmartRecruiters
   - {id: alten,    name: "ALTEN",              type: smartrecruiters, company: ALTEN,           queries: [stage, "fin d'études"], defense: "mixed"}
@@ -32,7 +32,8 @@ sources:
   - {id: ledger,   name: "Ledger",             type: ashby,     board: ledger,  defense: "no"}
   - {id: rtone,    name: "Rtone",              type: teamtailor, sub: rtone,    defense: "no", france: true}
   - {id: delair,   name: "Delair (drones)",    type: teamtailor, sub: delair,   defense: "mixed", france: true}
-  - {id: apside,   name: "Apside",             type: recruitee, sub: apside,    defense: "no", france: true}
+# Apside : désactivé (HTTP 404, page carrières introuvable). Pour le remettre : python -m monitor.discover <adresse carrières>
+#   - {id: apside,   name: "Apside",             type: recruitee, sub: apside,    defense: "no", france: true}
   - {id: hemeria,  name: "Hemeria",            type: recruitee, sub: hemeriagroup, defense: "mixed", france: true}
   - {id: imt,      name: "Institut Mines-Télécom", type: recruitee, sub: institutminestelecom, defense: "no", france: true}
 
