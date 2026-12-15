@@ -51,6 +51,11 @@
       </div>
     </section>
 
+    <details class="panel bank" id="bankBox">
+      <summary>Ma candidature <span id="bankSummary"></span></summary>
+      <div id="bankBody"></div>
+    </details>
+
     <p id="count" class="count" aria-live="polite"></p>
     <ol id="list" class="list"></ol>
     <div id="empty" class="empty" hidden></div>
@@ -64,9 +69,11 @@
 
     <footer class="foot">
       <p>Données : API et flux publics des plateformes de recrutement des entreprises. Vérifie toujours l'annonce d'origine avant de postuler.
-         Tes statuts « postulé / ignoré » restent dans ce navigateur uniquement.</p>
+         Tes statuts « postulé / ignoré » et ta banque de candidature restent dans ce navigateur uniquement.</p>
     </footer>
   </main>
+  <script src="candidature-engine.js"></script>
+  <script src="candidature.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

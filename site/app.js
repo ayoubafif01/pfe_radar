@@ -158,6 +158,7 @@
       o.snippet ? el("p", { class: "snippet", text: o.snippet }) : null,
       el("div", { class: "actions" },
         url ? el("a", { class: "btn primary", href: url, target: "_blank", rel: "noopener noreferrer", text: "Voir l'offre" }) : null,
+        window.PFECandidature ? el("button", { class: "btn", type: "button", onclick: () => window.PFECandidature.open(o), text: "Candidature" }) : null,
         el("button", { class: "btn", type: "button", "aria-pressed": st === "applied", onclick: setStatus("applied"), text: "J'ai postulé" }),
         el("button", { class: "btn", type: "button", "aria-pressed": st === "ignored", onclick: setStatus("ignored"), text: "Ignorer" })));
   }
