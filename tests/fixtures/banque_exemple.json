@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "identite": {
+    "nom": "Camille EXEMPLE", "ville": "Ville-Exemple", "tel": "+33 6 00 00 00 00", "email": "camille@example.org",
+    "linkedin": "https://www.linkedin.com/in/exemple/", "linkedin_aff": "linkedin.com/in/exemple",
+    "github": "https://github.com/exemple", "github_aff": "github.com/exemple",
+    "lettre_entete": ["Étudiante en Master 2", "Systèmes Embarqués"], "lettre_ville": "Ville-Exemple"
+  },
+  "formation": {
+    "classic": [["Université Exemple", "Ville-Exemple", "Master 2 -- Systèmes Embarqués", "2026 -- 2027"]],
+    "robo": [["Université Exemple", "Ville-Exemple", "Master 2 -- Systèmes Embarqués", "2026 -- 2027"]]
+  },
+  "activites": {"classic": "\\textbf{Club robotique} : ateliers.", "robo": "\\textbf{Club robotique} : ateliers."},
+  "experiences": {
+    "stage_robot": {
+      "nom": "Stage robotique", "mots_cles": ["ros", "robot", "moveit"], "phrase": "Chez Exemple \\& Cie, j'ai programmé un robot sous ROS 2.",
+      "defaut": "v1", "variantes": {"v1": {"org": "Exemple \\& Cie", "lieu": "Pays", "intitule": "Stage -- Robotique", "date": "Été 2026", "puces": ["Chaîne \\textbf{ROS 2}."], "theme": null}}
+    }
+  },
+  "projets": {
+    "noyau": {
+      "nom": "Noyau temps réel", "mots_cles": ["rtos", "zephyr", "temps reel"], "phrase": "J'ai écrit un noyau temps réel.", "draft": false,
+      "defaut": "p1", "variantes": {"p1": {"titre": "Noyau temps réel", "pile": "C, RTOS", "date": "Oct. 2026", "puces": ["Ordonnanceur."], "theme": null}}
+    },
+    "fpga_uart": {
+      "nom": "UART en VHDL", "mots_cles": ["vhdl", "fpga", "uart"], "phrase": "J'ai conçu un UART en VHDL.", "draft": false,
+      "defaut": "p1", "variantes": {"p1": {"titre": "UART en VHDL", "pile": "VHDL", "date": "Juin 2026", "puces": ["Émetteur et récepteur."], "theme": null}}
+    },
+    "brouillon_hls": {
+      "nom": "Accélérateur HLS", "mots_cles": ["hls", "vivado", "fpga"], "phrase": "Brouillon.", "draft": true,
+      "defaut": "p1", "variantes": {"p1": {"titre": "Accélérateur HLS", "pile": "HLS", "date": "Déc. 2026", "puces": ["À valider."], "theme": null}}
+    }
+  },
+  "profils": {
+    "firmware": {
+      "theme": "classic", "titre": "Élève-ingénieure | Firmware", "profil": "Étudiante en Master 2.", "xp": ["stage_robot"], "projets": ["noyau"],
+      "variantes": {}, "competences": [["Embarqué : ", "C, RTOS"], ["Matériel : ", "VHDL"]], "formation": "classic", "activites": "classic",
+      "mots_cles": {"firmware": 3, "rtos": 2, "zephyr": 3, "temps reel": 2}, "taille": 10, "espace": 1.2
+    },
+    "hardware": {
+      "theme": "robo", "titre": "Élève-ingénieure | FPGA", "profil": "Étudiante en Master 2, FPGA.", "xp": ["stage_robot"], "projets": ["fpga_uart"],
+      "variantes": {}, "competences": [["Matériel : ", "VHDL"]], "formation": "robo", "activites": "robo",
+      "mots_cles": {"fpga": 3, "vhdl": 3, "rtl": 3, "hls": 3}, "taille": 10, "espace": 1.2
+    }
+  },
+  "ajouts_competences": [{"mots_cles": ["vivado", "hls"], "cible": "Mat", "ajouter": "Vivado, Vitis HLS", "label_si_absent": "FPGA : "}],
+  "lettre": {"formule": "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.", "dispo": "Je suis disponible dès mars 2027."}
+}
