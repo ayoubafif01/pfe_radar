@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>PFE Radar — stages embarqué / firmware / hardware</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230b5fff%27/%3E%3Cpath d=%27M8 16h5l2-6 3 12 2-6h4%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272.5%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <div>
+        <h1>PFE Radar</h1>
+        <p class="sub">Stages de fin d'études en France · embarqué, firmware, hardware</p>
+      </div>
+      <div id="live" class="live" role="status" aria-live="polite">Chargement…</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="tiles" id="tiles" aria-label="Résumé"></section>
+
+    <section class="panel" aria-label="Filtres">
+      <div class="filters">
+        <label class="field grow">
+          <span>Recherche</span>
+          <input id="q" type="search" placeholder="firmware, Zephyr, FPGA, Grenoble, NXP…" autocomplete="off">
+        </label>
+        <label class="field">
+          <span>Entreprise</span>
+          <select id="company"><option value="">Toutes</option></select>
+        </label>
+        <label class="field">
+          <span>Trier par</span>
+          <select id="sort">
+            <option value="recent">Plus récentes</option>
+            <option value="seen">Vues en dernier</option>
+            <option value="score">Pertinence</option>
+          </select>
+        </label>
+      </div>
+      <div class="chips" id="tagChips" role="group" aria-label="Thèmes"></div>
+      <div class="toggles">
+        <label><input type="checkbox" id="fNew"> Nouvelles (48 h)</label>
+        <label><input type="checkbox" id="f2027"> Mentionne 2027</label>
+        <label><input type="checkbox" id="fDefense"> Afficher la défense</label>
+        <label><input type="checkbox" id="fClosed"> Afficher les offres fermées</label>
+        <label><input type="checkbox" id="fDone"> Afficher mes « postulé / ignoré »</label>
+      </div>
+    </section>
+
+    <p id="count" class="count" aria-live="polite"></p>
+    <ol id="list" class="list"></ol>
+    <div id="empty" class="empty" hidden></div>
+
+    <details class="panel sources" id="sourcesBox">
+      <summary>État des sources <span id="sourcesSummary"></span></summary>
+      <div class="table-wrap"><table id="sources"></table></div>
+      <p class="note">Chaque ligne est une page carrières réelle interrogée à chaque passage. Une source en erreur n'efface jamais d'offres :
+        les offres déjà trouvées restent affichées jusqu'à la prochaine lecture réussie.</p>
+    </details>
+
+    <footer class="foot">
+      <p>Données : API et flux publics des plateformes de recrutement des entreprises. Vérifie toujours l'annonce d'origine avant de postuler.
+         Tes statuts « postulé / ignoré » restent dans ce navigateur uniquement.</p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
