@@ -5,6 +5,8 @@
 #           "mixed" -> société civile ET défense : l'offre est classée « défense » seulement si son texte l'indique
 #           "yes"   -> activité défense : toutes ses offres sont étiquetées défense (cachées par défaut)
 # france  : true    -> toutes les offres sont en France même si le lieu est vide
+# min_score : 3     -> (facultatif) seuil de pertinence propre à la source ; 3 = un mot-clé du domaine doit figurer dans le TITRE.
+#                      Utile quand la description contient la présentation de l'entreprise (ex. une société de robots).
 # Ajouter une entreprise : `python -m monitor.discover https://careers.exemple.com` te donne le bloc à coller.
 
 sources:
@@ -35,7 +37,7 @@ sources:
 # Apside : désactivé (HTTP 404, page carrières introuvable). Pour le remettre : python -m monitor.discover <adresse carrières>
 #   - {id: apside,   name: "Apside",             type: recruitee, sub: apside,    defense: "no", france: true}
   - {id: aliceandbob, name: "Alice & Bob (quantique)", type: lever, site: alice-bob, defense: "no"}
-  - {id: exotec,   name: "Exotec (robotique d'entrepôt)", type: workable, account: exotec, defense: "no"}
+  - {id: exotec,   name: "Exotec (robotique d'entrepôt)", type: workable, account: exotec, defense: "no", min_score: 3}
   - {id: hemeria,  name: "Hemeria",            type: recruitee, sub: hemeriagroup, defense: "mixed", france: true}
   - {id: imt,      name: "Institut Mines-Télécom", type: recruitee, sub: institutminestelecom, defense: "no", france: true}
 
