@@ -140,7 +140,7 @@
    "y2027": true
   },
   {
-   "closed_at": null,
+   "closed_at": "2026-12-16T04:58:49Z",
    "company": "Institut Mines-Télécom",
    "contract": "internship IMT Nord Europe",
    "defense": "no",
@@ -207,7 +207,7 @@
    "y2027": true
   },
   {
-   "closed_at": null,
+   "closed_at": "2026-12-16T04:58:49Z",
    "company": "Institut Mines-Télécom",
    "contract": "internship Mines Saint-Etienne",
    "defense": "no",
@@ -276,7 +276,7 @@
    "y2027": false
   },
   {
-   "closed_at": null,
+   "closed_at": "2026-12-16T04:58:49Z",
    "company": "Institut Mines-Télécom",
    "contract": "internship Mines Saint-Etienne",
    "defense": "no",
@@ -749,7 +749,7 @@
    "y2027": false
   },
   {
-   "closed_at": null,
+   "closed_at": "2026-12-16T04:58:49Z",
    "company": "Kickmaker (Lever)",
    "contract": "Stage",
    "defense": "yes",
