@@ -1,6 +1,28 @@
 {
- "generated_at": "2026-12-15T13:54:04Z",
+ "generated_at": "2026-12-18T11:10:58Z",
  "offers": [
+  {
+   "closed_at": null,
+   "company": "RTE",
+   "contract": "Full-time",
+   "defense": "yes",
+   "first_seen": "2026-12-18T11:10:58Z",
+   "fp": "4402767e762f639d",
+   "id": "rte:744000167833314",
+   "location": "Toulouse, Occitanie",
+   "notified_at": null,
+   "published": "2026-12-18T09:12:12Z",
+   "score": 2,
+   "snippet": "Donnez la bonne énergie à votre avenir, formez-vous avec RTE ! RTE est le gestionnaire du réseau français de transport d’électricité. En charge du plus grand réseau haute et très haute tension d’Europe, nous avons la responsabilité de garantir à plus de 67 millions de consommateurs, aux industries et aux distributeurs,…",
+   "source": "rte",
+   "tags": [
+    "firmware",
+    "hardware"
+   ],
+   "title": "Stage PFE – Ingénieur méthodes et maintenance d'une liaison électrique HVDC (France-Espagne) F/H",
+   "url": "https://jobs.smartrecruiters.com/RTE1/744000167833314-stage-pfe-ingenieur-methodes-et-maintenance-d-une-liaison-electrique-hvdc-france-espagne-f-h",
+   "y2027": false
+  },
   {
    "closed_at": null,
    "company": "Hemeria",
@@ -705,7 +727,7 @@
    "y2027": false
   },
   {
-   "closed_at": null,
+   "closed_at": "2026-12-18T11:10:58Z",
    "company": "ALTEN",
    "contract": "Intern",
    "defense": "no",
