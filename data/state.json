@@ -1,76 +1,76 @@
 {
  "meta": {
   "adzuna": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "airbus": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "aliceandbob": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "alten": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "bosch": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "cadence": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "delair": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "exotec": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "hemeria": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "imt": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "kickmaker": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "kickmaker_lever": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "ledger": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "mks": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "netatmo": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "nxp": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "otis": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "renault": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "rte": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "rtone": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "scalian": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "sodern": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "valeo": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   },
   "verkor": {
-   "last_attempt": "2026-12-20T13:23:38Z"
+   "last_attempt": "2026-12-20T17:54:22Z"
   }
  },
  "pending": {},
@@ -3287,6 +3287,378 @@
    "h": "112f4f58e5",
    "ts": "2026-12-15T11:05:00Z"
   },
+  "mks:AI-Engineer_R24182": {
+   "h": "3db63dc80b",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Account-Engineer---_R17527-3": {
+   "h": "52387951c5",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Account-Payable-Specialist_R24377": {
+   "h": "bba048eccb",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Assembler-2_R23984": {
+   "h": "a364c004ed",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Associate-Laboratory-Analyst--Chemical-Manufacturing_R23489": {
+   "h": "6f990a4873",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Associate-Marketing-Communications-Student_R20654": {
+   "h": "874403eba3",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Auszubildende-fr-das-Berufsbild-Industriekaufmann--frau--m-w-d-_R19087": {
+   "h": "ceb37fad30",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Auszubildende-fr-das-Berufsbild-Industriemechaniker--m-w-d-_R18954": {
+   "h": "52b8c8bfb8",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Automation-Engineer--w-m-d-_R23214": {
+   "h": "1f0fb6b950",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Business-Financial-Analyst---Europe_R21276-1": {
+   "h": "520b81a142",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Business-System-Analyst-SAP-Support--MM---WM-_R23981": {
+   "h": "4312ef5089",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:CNC-Machinist--Polishing---YS-_R24504": {
+   "h": "93dca91af0",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:CNC-Machinist--Polishing---YS-c_R24502": {
+   "h": "7a54e53328",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:CNC-Machinist--Spindle---YS-_R23385": {
+   "h": "acd3732a86",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:CNC-Machinist_R22022": {
+   "h": "5c944070d5",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:CNC-Machinist_R24264": {
+   "h": "5c944070d5",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:CNC-Machinist_R24837": {
+   "h": "5c944070d5",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:CS-Lab-Specialist_R24848": {
+   "h": "7b7f227e2d",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Chef-d-quipe-h-f_R23043": {
+   "h": "f38126dee8",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Chef-d-quipe-h-f_R23063": {
+   "h": "4b68de10f0",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Chemist--Raw-Material-Qualification_R24723": {
+   "h": "857e23dbfc",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Contrleur-qualit-h-f_R23169": {
+   "h": "1a90d2e47c",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Contrleur-qualit-h-f_R23170": {
+   "h": "1a90d2e47c",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Coordinateur-Administratif-et-Services-Gnraux-h-f_R23501": {
+   "h": "43f4f51bef",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Customer-Service-Representative_R24541-1": {
+   "h": "7c471bf40e",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Customer-Service-Representative_R24882": {
+   "h": "7c471bf40e",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Design-Engineer--w-m-d---Electrical-Engineering---befristet-auf-24-Monate_R21643": {
+   "h": "d2407e47b0",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Development-Engineer--m-w-d----Mechanical-Design--Vertical-Plating_R23221": {
+   "h": "a1716ed4f3",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Director--Finance_R24953": {
+   "h": "72bebc0808",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:EHS-Senior-Manager_R23648": {
+   "h": "b90c212d4a",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Elektroanlagenmonteur--m-w-d----befristet-auf-12-Monate_R21518": {
+   "h": "b1fca2738e",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Elektroanlagenmonteur--m-w-d-_R21524": {
+   "h": "1ea4a5f364",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Equipment-Maintenance-Tech--Ing-tehnician-electromecanic-si-automatizari_R22851": {
+   "h": "ec05aae97f",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:FP-A-Manager_R23760": {
+   "h": "fa263cd367",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Financial-Planning-and-Analysis--FP-A--Intern--1-year-_R20775": {
+   "h": "ff09b4b634",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Fraiseur-Fraiseuse-CN_R23088": {
+   "h": "fa241fa327",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:GL-and-Holding-Accountant_R24806": {
+   "h": "f32319ff8d",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:General-Ledger-Specialist_R23223-1": {
+   "h": "02ab7fef65",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Global-E-Invoicing-Manager--m-f-d-_R24519": {
+   "h": "19e6c1004e",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Global-HS-Classification-Specialist_R22943": {
+   "h": "888e947eb5",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Global-HS-Classification-Specialist_R23413-1": {
+   "h": "888e947eb5",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Head-of-Engineering--m-w-d-_R23428": {
+   "h": "b5ec0a4b1e",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Import-Export-Analyst_R22852": {
+   "h": "9dfebb61c6",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Import-Export-Specialist_R19883": {
+   "h": "7e601b773c",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Import-Export-Specialist_R24252": {
+   "h": "7e601b773c",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Ingnieur-bureau-d-tudes-mcaniques-h-f_R23657": {
+   "h": "edae2ed5c8",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Inside-Sales-Engineer-h-f_R23515-1": {
+   "h": "178d4d751d",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Junior-Procurement-Specialist--m-w-d----befristet-auf-1-Jahr_R25051": {
+   "h": "99a671a0a5",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Mechanical-Engineer_R23280-1": {
+   "h": "d15acfbee1",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Mitarbeiter-Logistik---Versand--m-w-d-_R24466": {
+   "h": "5e7b275acf",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Monteur-Recetteur-H-F_R22979": {
+   "h": "2c4d59aa0b",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Operational-Controller--m-w-d-_R15099": {
+   "h": "0ea0e51872",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Optical-Engineer--m-f-d-_R22178": {
+   "h": "60202e792a",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Optics-Cleaner-1_R24556": {
+   "h": "4f613cf9b0",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Opto-Mech-Technician_R24060": {
+   "h": "c700d9a915",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Opto-Mech-Technician_R24064": {
+   "h": "c700d9a915",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Opto-Mech-Technician_R24065-1": {
+   "h": "c700d9a915",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Payment-Specialist_R24374-1": {
+   "h": "73d41b873a",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Planning-specialist_R24338": {
+   "h": "a75530ebbd",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Principal-Architect---SAP-Basis_R20878": {
+   "h": "b5315bbd9c",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Principal-Cost-Accountant_R23435": {
+   "h": "c1fcd8823f",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Principal-Engineer--m-w-d----Mechanical-Design--Vertical-Plating_R23220": {
+   "h": "c1fac9b3d7",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Principal-FW-Engineer_R24156": {
+   "h": "e2fa853bd3",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Principle-Supply-Chain-AI-Solution-Lead_R20855": {
+   "h": "1fb4760523",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Process-Engineer--m-w-d----Chemical-Manufacturing_R23896": {
+   "h": "170e496b61",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Product-Safety-Specialist--R-D_R22772": {
+   "h": "a154736c09",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Quality-Engineer_R21628": {
+   "h": "ecc111cd22",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Responsable-d-quipe-de-conception-avance-en-mcatronique----Senior-Manager-R-D--H-F-_R19377": {
+   "h": "ec513d1614",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Responsable-production-h-f_R23640": {
+   "h": "a9e123c3db",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Senior-Accountant_R20887": {
+   "h": "731a17b6ba",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Senior-Accounts-Receivable-Specialist_R22019": {
+   "h": "fd61365835",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Senior-Cost-Accountant_R23266": {
+   "h": "cd16957dac",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Senior-HR-Business-Partner--m-w-d-_R18225": {
+   "h": "7dcebdd68a",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Senior-Manager--Master-Data-Governance-and-Management--w-m-d-_R23346": {
+   "h": "70389773c8",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Senior-Scientist--m-f-d-_R23449-1": {
+   "h": "ca9b75cd5f",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Senior-Software-Engineer_R23740": {
+   "h": "8ba9c86b7a",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Senior-Test-Engineer_R24559": {
+   "h": "bfaa831354",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Service-Techniker--m-w-d--fr-Reparatur-und-Rekalibrierung--R-R--im-Innendienst_R24467": {
+   "h": "b9db1fe320",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Should-Cost-Analyst---Mechanical_R23824": {
+   "h": "102e580f71",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Site-Operations-Leader---Bangalore-Center_R22692": {
+   "h": "d705a57ae0",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Sr-Category-Manager_R24935": {
+   "h": "10ec0538f0",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Sr-IT-Business-Systems-Analyst_R24811": {
+   "h": "d9f30f336c",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Sr-R-D-Engineer_R24601": {
+   "h": "9e55875c1d",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Technical-Sales-Manager--m-w-d----Fixed-Term-Contract--2-Years-_R23189-1": {
+   "h": "7897c882cb",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Technicien-Contrle-Qualit-h-f_R23171-1": {
+   "h": "a58f76a57a",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Usineur-Usineuse-h-f_R23054-1": {
+   "h": "574e902c06",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Usineur-Usineuse_R23078-4": {
+   "h": "bacfccc07e",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Usineur-Usineuse_R23086": {
+   "h": "1e08d4741e",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Werkstudent--m-w-d--Technischer-Service---Instandhaltung_R23914": {
+   "h": "2726247d00",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:Working-Student--m-f-d--in-Microscopy---Materialography_R24120": {
+   "h": "dc5fd8edb4",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:XMLNAME--Senior--Application-Engineer--m-f-d-_R24649": {
+   "h": "2f7a22c755",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:XMLNAME-2027-Spring-Industrial-Engineer-Undergraduate-Intern_R20589": {
+   "h": "03f118fb4a",
+   "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:XMLNAME-2027-Spring-Software-Engineer-Undergraduate-Intern_R20637": {
+   "h": "7bc0e2b7d5",
+   "ts": "2026-12-20T17:54:22Z"
+  },
   "netatmo:744000136020589": {
    "h": "c296c7abb4",
    "ts": "2026-12-15T13:54:04Z"
@@ -3580,5 +3952,5 @@
    "ts": "2026-12-15T11:05:00Z"
   }
  },
- "saved_at": "2026-12-20T13:23:38Z"
+ "saved_at": "2026-12-20T17:54:22Z"
 }
