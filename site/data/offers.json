@@ -1,6 +1,29 @@
 {
- "generated_at": "2026-12-18T11:10:58Z",
+ "generated_at": "2026-12-22T18:02:20Z",
  "offers": [
+  {
+   "closed_at": null,
+   "company": "Hemeria",
+   "contract": "internship",
+   "defense": "no",
+   "first_seen": "2026-12-22T18:02:20Z",
+   "fp": "81242ab47dc3eddd",
+   "id": "hemeria:2887305",
+   "location": "Toulouse, Occitanie, France",
+   "notified_at": null,
+   "published": null,
+   "score": 5,
+   "snippet": "Dans le cadre de ses activités de développement de systèmes spatiaux, HEMERIA souhaite concevoir un banc de test polyvalent destiné à la validation de cartes électroniques en laboratoire. L’objectif du stage est de développer un banc de test reposant sur une plateforme de type Arduino ou Raspberry Pi, associé à un outi…",
+   "source": "hemeria",
+   "tags": [
+    "firmware",
+    "embarqué",
+    "hardware"
+   ],
+   "title": "STAGE : Développement banc de test cartes électroniques",
+   "url": "https://hemeriagroup.recruitee.com/o/stage-developpement-banc-de-test-cartes-electroniques",
+   "y2027": false
+  },
   {
    "closed_at": null,
    "company": "RTE",
@@ -590,6 +613,28 @@
    "title": "Stage - Développement embarqué : Passerelle multiprotocole Zigbee/Thread",
    "url": "https://jobs.smartrecruiters.com/Netatmo/744000159456965-stage-developpement-embarque-passerelle-multiprotocole-zigbee-thread-",
    "y2027": false
+  },
+  {
+   "closed_at": null,
+   "company": "Alice & Bob (quantique)",
+   "contract": "Intern / Stage",
+   "defense": "no",
+   "first_seen": "2026-12-22T18:02:20Z",
+   "fp": "c32dfbeecb45f5c0",
+   "id": "aliceandbob:f73b85dd-1d5a-4406-aa81-47c73aa635cd",
+   "location": "Aubervilliers",
+   "notified_at": null,
+   "published": "2026-10-19T15:43:44Z",
+   "score": 2,
+   "snippet": "Alice & Bob is developing the first universal, fault-tolerant quantum computer to solve the world’s hardest problems. The quantum computer we envision building is based on a new kind of superconducting qubit: the Schrödinger cat qubit 🐈‍⬛. In comparison to other superconducting platforms, cat qubits have the astonishin…",
+   "source": "aliceandbob",
+   "tags": [
+    "hardware",
+    "robotique"
+   ],
+   "title": "Mechanical Engineering Intern M/F",
+   "url": "https://jobs.lever.co/alice-bob/f73b85dd-1d5a-4406-aa81-47c73aa635cd",
+   "y2027": true
   },
   {
    "closed_at": null,
