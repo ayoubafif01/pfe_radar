@@ -1,6 +1,29 @@
 {
- "generated_at": "2026-12-22T18:02:20Z",
+ "generated_at": "2026-12-23T10:43:23Z",
  "offers": [
+  {
+   "closed_at": null,
+   "company": "Netatmo (Legrand)",
+   "contract": "Intern",
+   "defense": "no",
+   "first_seen": "2026-12-23T10:43:23Z",
+   "fp": "e73979776fd9feff",
+   "id": "netatmo:744000168712189",
+   "location": "Boulogne-Billancourt, IDF",
+   "notified_at": null,
+   "published": "2026-12-23T10:14:06Z",
+   "score": 3,
+   "snippet": "As part of the Legrand group, a global leader in electrical and digital infrastructure for buildings, Netatmo leads the development of smart home software and connected consumer electronics for millions of users worldwide, combining the agility of a product-driven company with the scale and reach of a global group. We …",
+   "source": "netatmo",
+   "tags": [
+    "embarqué",
+    "hardware",
+    "iot"
+   ],
+   "title": "Technical Product Owner (H/F)",
+   "url": "https://jobs.smartrecruiters.com/Netatmo/744000168712189-technical-product-owner-h-f-",
+   "y2027": true
+  },
   {
    "closed_at": null,
    "company": "Hemeria",
