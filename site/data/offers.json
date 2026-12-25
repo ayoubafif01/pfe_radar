@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:43:23Z",
+ "generated_at": "2026-12-25T09:33:03Z",
  "offers": [
   {
    "closed_at": null,
@@ -500,6 +500,52 @@
   },
   {
    "closed_at": null,
+   "company": "Cadence",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-25T09:33:03Z",
+   "fp": "89a1d8991875c9cf",
+   "id": "cadence:Physical-Security-Engineer---internship_R57298",
+   "location": "CESSON SEVIGNE 01",
+   "notified_at": null,
+   "published": "2026-12-04T09:33:03Z",
+   "score": 3,
+   "snippet": "At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology. Cadence est un leader clé dans le domaine de la conception électronique, s’appuyant sur plus de 30 ans d’expertise en logiciels de calcul. Nous appliquons notre stratégie de conception intelligente des systèmes…",
+   "source": "cadence",
+   "tags": [
+    "firmware",
+    "hardware",
+    "fpga-asic"
+   ],
+   "title": "Physical Security Engineer - internship",
+   "url": "https://cadence.wd1.myworkdayjobs.com/fr-FR/External_Careers/job/CESSON-SEVIGNE-01/Physical-Security-Engineer---internship_R57298",
+   "y2027": false
+  },
+  {
+   "closed_at": null,
+   "company": "Cadence",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-25T09:33:03Z",
+   "fp": "42dad99865517367",
+   "id": "cadence:AI-Transformation-Associate-Intern-for-Marketing_R57392-1",
+   "location": "CESSON SEVIGNE 01",
+   "notified_at": null,
+   "published": "2026-11-30T09:33:03Z",
+   "score": 3,
+   "snippet": "At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology. Cadence is a pivotal leader in electronic design, building upon more than 30 years of computational software expertise. We apply our Intelligent System Design strategy to deliver software, hardware, and IP that…",
+   "source": "cadence",
+   "tags": [
+    "embarqué",
+    "hardware",
+    "sécurité-embarquée"
+   ],
+   "title": "AI Transformation Associate Intern for Marketing",
+   "url": "https://cadence.wd1.myworkdayjobs.com/fr-FR/External_Careers/job/CESSON-SEVIGNE-01/AI-Transformation-Associate-Intern-for-Marketing_R57392-1",
+   "y2027": true
+  },
+  {
+   "closed_at": null,
    "company": "ALTEN",
    "contract": "Intern",
    "defense": "no",
@@ -521,6 +567,76 @@
    ],
    "title": "Stage Innovation : Ingénieur Systèmes autonomes coopératifs",
    "url": "https://jobs.smartrecruiters.com/ALTEN/744000163870488-stage-innovation-ingenieur-systemes-autonomes-cooperatifs",
+   "y2027": false
+  },
+  {
+   "closed_at": null,
+   "company": "Cadence",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-25T09:33:03Z",
+   "fp": "12033b3fef033b5b",
+   "id": "cadence:Software-Engineering-Intern--API-Pseudo-Emulator_R57169",
+   "location": "CESSON SEVIGNE 01",
+   "notified_at": null,
+   "published": "2026-11-25T09:33:03Z",
+   "score": 4,
+   "snippet": "At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology. Cadence est un leader clé dans le domaine de la conception électronique, s’appuyant sur plus de 30 ans d’expertise en logiciels de calcul. Nous appliquons notre stratégie de conception intelligente des systèmes…",
+   "source": "cadence",
+   "tags": [
+    "embarqué",
+    "hardware",
+    "fpga-asic",
+    "sécurité-embarquée"
+   ],
+   "title": "Software Engineering Intern –API Pseudo-Emulator",
+   "url": "https://cadence.wd1.myworkdayjobs.com/fr-FR/External_Careers/job/CESSON-SEVIGNE-01/Software-Engineering-Intern--API-Pseudo-Emulator_R57169",
+   "y2027": false
+  },
+  {
+   "closed_at": null,
+   "company": "Cadence",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-25T09:33:03Z",
+   "fp": "ae7e08587ac9a017",
+   "id": "cadence:Internship---Design-Engineer_R57218",
+   "location": "PARIS, FRANCE",
+   "notified_at": null,
+   "published": "2026-11-25T09:33:03Z",
+   "score": 4,
+   "snippet": "At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology. Cadence est un acteur majeur de la conception électronique, s’appuyant sur plus de 30 ans d’expertise dans les logiciels de calcul et de simulation. Nous mettons en œuvre notre stratégie « Intelligent System De…",
+   "source": "cadence",
+   "tags": [
+    "embarqué",
+    "hardware",
+    "fpga-asic",
+    "sécurité-embarquée"
+   ],
+   "title": "Internship – Design Engineer",
+   "url": "https://cadence.wd1.myworkdayjobs.com/fr-FR/External_Careers/job/PARIS-FRANCE/Internship---Design-Engineer_R57218",
+   "y2027": false
+  },
+  {
+   "closed_at": null,
+   "company": "Cadence",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-25T09:33:03Z",
+   "fp": "2865654aa43c22b8",
+   "id": "cadence:FPGA-Design-Engineer-Intern_R57302",
+   "location": "CESSON SEVIGNE 01",
+   "notified_at": null,
+   "published": "2026-11-25T09:33:03Z",
+   "score": 4,
+   "snippet": "At Cadence, we hire and develop leaders and innovators who want to make an impact on the world of technology. Cadence is a pivotal leader in electronic design, building upon more than 30 years of computational software expertise. We apply our Intelligent System Design strategy to deliver software, hardware, and IP that…",
+   "source": "cadence",
+   "tags": [
+    "hardware",
+    "fpga-asic"
+   ],
+   "title": "FPGA Design Engineer Intern",
+   "url": "https://cadence.wd1.myworkdayjobs.com/fr-FR/External_Careers/job/CESSON-SEVIGNE-01/FPGA-Design-Engineer-Intern_R57302",
    "y2027": false
   },
   {

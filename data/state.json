@@ -1,79 +1,91 @@
 {
  "meta": {
   "adzuna": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "airbus": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "aliceandbob": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "alten": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "bosch": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "cadence": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "delair": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "exotec": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "hemeria": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "imt": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "kickmaker": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "kickmaker_lever": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "ledger": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "mks": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "netatmo": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "nxp": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "otis": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "renault": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "rte": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "rtone": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "scalian": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "sodern": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "valeo": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   },
   "verkor": {
-   "last_attempt": "2026-12-25T02:36:52Z"
+   "last_attempt": "2026-12-25T09:33:03Z"
   }
  },
- "pending": {},
+ "pending": {
+  "cadence:Analog-Mixed-Signal-IC-Design-Co-Op-Intern---Summer-2026----Stage-Co-Op-en-Conception-de-CI-Analogiques-Signal-Mixte--t--2026-_R53993-2": 1,
+  "cadence:Digital-Verification-Intern_R57455": 1,
+  "cadence:Intern---Design-Engineering_R56890": 1,
+  "cadence:Intern--Application-Engineering---CAE-Structural-Simulation_R57465": 1,
+  "cadence:Intern-Design-Engineering_R57429-1": 1,
+  "cadence:Intern-Physical-Design-Engineer_R57432": 1,
+  "cadence:Intern-Product-Validation_R51682": 1,
+  "cadence:Intern-Product-Validation_R56302": 1,
+  "cadence:Product-Validation-Intern_R52878": 1,
+  "cadence:Product-Validation-Intern_R52879": 1,
+  "cadence:software-engineering-intern_R52210": 1
+ },
  "rejected": {
   "aliceandbob:077df214-a37c-4b56-96c3-c7696994cd40": {
    "h": "ac7fb2153d",
@@ -2339,6 +2351,838 @@
    "h": "68acf7ecec",
    "ts": "2026-12-24T17:11:47Z"
   },
+  "cadence:Accounting-Generalist_R56744": {
+   "h": "84e597ea56",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Analog-CAD-Engineering-specialist_R54926": {
+   "h": "cc5bfc6a5b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Application-Engineer-Architect--STA-SignOff-_R56804": {
+   "h": "25c5c096d4",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Applied-ML---Functional-Verification-Engineer_R53564": {
+   "h": "1684bae41c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Applied-ML---Functional-Verification-Engineer_R53573": {
+   "h": "1684bae41c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Applied-ML-Director--Technical-Team-Lead-_R55196": {
+   "h": "675a60db43",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:CFD-software-enginner_R55743": {
+   "h": "5e5bda32c8",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:CST-Application-Engineer-Intern---Silicon_R56655-1": {
+   "h": "31cded3286",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:CST-Intern---Data-Center-GTM-Intern_R57099-2": {
+   "h": "a36192230d",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Chip-Lead---Physical-Design-Director_R54647": {
+   "h": "7b9b83ab29",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Cloud-Technical-Business-Development---Cloud-Product-Marketing-Director_R56102": {
+   "h": "b814009161",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Configuration-Management-Engineer-II_R56402": {
+   "h": "fc29d3a376",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Customer-Engagement-Architect_R56485": {
+   "h": "4218983a78",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:DFT-Design-Engineer_R55131": {
+   "h": "9cf860699b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:DSP-Hardware-Design-Engineer_R56126": {
+   "h": "d3813fff19",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:DSP-Product-Marketing-Manager_R54933": {
+   "h": "da79dc956f",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Deal-Desk-Finance-Manager_R56173": {
+   "h": "6bc139bc76",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Design-Architect_R56292": {
+   "h": "94b09b10de",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Design-Engineering-Architect---Systems-and-Interfaces_R57024": {
+   "h": "3e68b1b988",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Design-Verification-Architect_R57199": {
+   "h": "75b1af3362",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Design-engineering-Architect_R46808": {
+   "h": "1fb87a6193",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Digital-Electronics-Engineering-Intern--3-6-months-_R57319": {
+   "h": "1211530cc1",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Director---Sr-Corporate-Counsel_R55986": {
+   "h": "355d07b9c2",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Director--Government-Affairs_R55828": {
+   "h": "6b9c94257c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Embedded-Systems-Verification-Engineer-Intern_R57191": {
+   "h": "280d770ce9",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Finance-Manager_R55972": {
+   "h": "dff996c08c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Firmware---Diagnostics-Architect_R56840": {
+   "h": "813f0e79f4",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Government-Contracts-Manager_R56626": {
+   "h": "b513d1e553",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:HR-Operations-Assistant_R57082": {
+   "h": "b83c4d1301",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:HW-SW-Engineer_R48117": {
+   "h": "e4fb964da8",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:IP-Sr-Sales-Representative_R47970": {
+   "h": "83d8972304",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:IT---Staff-Network-Engineer_R54008": {
+   "h": "0ba77930fa",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:IT--Sr-Staff-Systems-Engineer_R49863": {
+   "h": "c973e89974",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:IT--Sr-Systems-Engineer_R56197": {
+   "h": "402f3238a9",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:IT--Staff-Systems-Engineer--Server-Farm-_R57231": {
+   "h": "7d1e4748ee",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:IT--Staff-Systems-Engineer_R47056": {
+   "h": "a2265243ec",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:IT-Internship--Techstop-Support-_R57021": {
+   "h": "e5a061c6a0",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Information-Security-Architect---Endpoint-Security---EDR-XDR_R56409": {
+   "h": "138ea94e66",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Intern---Characterization-and-Support--Fall-2026-_R56108-2": {
+   "h": "e506262ed3",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Intern---Design-Engineering_R57483": {
+   "h": "8f3e4d52a9",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Intern--Application-Engineering---CAE-Simulation_R57192": {
+   "h": "2e86a10c7c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Intern-Physical-Design-Engineer_R57430": {
+   "h": "76ee999f95",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Intern-Product-Validation-Engineering--AI-Quality-Assurance--QA-_R56591": {
+   "h": "d93d7bb80c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Intern-Product-validation-engineer_R45769": {
+   "h": "b63adda7b5",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Intern-SSG_R55913": {
+   "h": "82f08b4627",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Intern-Software-Engineer--Summer-2027--Three-Month-Duration----_R57170": {
+   "h": "b7967ce6cf",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57171-1": {
+   "h": "b7967ce6cf",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57246": {
+   "h": "b7967ce6cf",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Intern-for-analog-circuit-design_R56881": {
+   "h": "9702b54896",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Internship--Integration-of-License-Management-and-Associated-Metrics-into-Securyzr-Server_R57178": {
+   "h": "87d64ea8f3",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Inventory-and-Logistics-Manager_R54483": {
+   "h": "c5da15cd7c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Junior-Paralegal--Contractor-_R56132": {
+   "h": "b259108934",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Junior-Product-Engineer_R56854-1": {
+   "h": "6faa4779d6",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Application-Engineer_R53789": {
+   "h": "ececd233ff",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Application-Engineer_R55026-1": {
+   "h": "ececd233ff",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Application-Engineer_R55105": {
+   "h": "ececd233ff",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Application-Engineer_R55211": {
+   "h": "ececd233ff",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Customer-Engagement-Engineer----Voltus_R54549": {
+   "h": "f5789c908c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Customer-Engagement-Engineer--Liberate_R54548": {
+   "h": "9e7d9fda07",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Customer-Engagement-Engineer_R56483": {
+   "h": "a371a16477",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Customer-Engagement-Engineer_R56484": {
+   "h": "a371a16477",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Customer-Engagement-Engineer_R56543": {
+   "h": "a371a16477",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Customer-Engagement-Engineer_R57767": {
+   "h": "a371a16477",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Design-Engineer---Verification_R56556": {
+   "h": "0e93cd0868",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Design-Engineer_R48480-1": {
+   "h": "61f47c7681",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Design-Engineer_R54412": {
+   "h": "61f47c7681",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Design-Engineer_R56454": {
+   "h": "61f47c7681",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Design-Engineer_R56547": {
+   "h": "61f47c7681",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Design-Engineer_R56549": {
+   "h": "61f47c7681",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Design-Engineer_R56610": {
+   "h": "61f47c7681",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Design-Engineer_R56670-1": {
+   "h": "61f47c7681",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Design-Engineer_R57340": {
+   "h": "61f47c7681",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Design-Engineer_R57426": {
+   "h": "61f47c7681",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Design-Engineer_R57427": {
+   "h": "61f47c7681",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Education-Application-Engineer--Analog-Mixed-Signal-_R50051": {
+   "h": "498b0fcce9",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Field-Service-Engineer_R56593": {
+   "h": "c955116d09",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Functional-Product-Engineer--Power-Analysis_R55776": {
+   "h": "89880d40a7",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Procurement-Operations-Specialist_R56587": {
+   "h": "7a4e276faf",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Product-Engineer---Genus---Innovus_R54547": {
+   "h": "1ef8b11676",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Product-Engineer--SoC-Verification_R54050": {
+   "h": "c53b81aff0",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Product-Engineer--Synthesis_R57505": {
+   "h": "2a910eee07",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Product-Engineer--System-Verification-and-Emulation_R53765": {
+   "h": "9a68901314",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Product-Engineer_R55309": {
+   "h": "a01785ab2d",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Product-Engineer_R55848": {
+   "h": "a01785ab2d",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Product-Engineer_R56898": {
+   "h": "a01785ab2d",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Quality-Engineer---HSV-Manufacturing_R54047": {
+   "h": "3fca8edd18",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Software-Engineer---AI-for-Hardware-Verification_R56580": {
+   "h": "de25b0983f",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Software-Engineer---Low-Power-Verification_R56210": {
+   "h": "b073b30ea5",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Software-Engineer--Back-End-Engineer-_R52298-1": {
+   "h": "c3daa17796",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Software-Engineer--Framework-_R56793-1": {
+   "h": "4e02703c15",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Software-Engineer-for-Virtuoso-ADE_R51742": {
+   "h": "4397bbec2f",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Software-Engineer_R53879": {
+   "h": "bed232f9bf",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Software-Engineer_R54264": {
+   "h": "bed232f9bf",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Software-Engineer_R55003": {
+   "h": "bed232f9bf",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Software-Engineer_R55549": {
+   "h": "bed232f9bf",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Software-Engineer_R56737-1": {
+   "h": "d50f20f739",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Solutions-Engineer---AE_R44903": {
+   "h": "3738cd07e6",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Lead-Verification-Engineer---Embedded-Systems_R57190": {
+   "h": "9d12ef9c79",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Oracle-EPM-Cloud-Application---Integration-Analyst_R57291": {
+   "h": "7c2c4e04e6",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:PV-Intern-for-Circuit-Simulation_R56323-1": {
+   "h": "91160c93e7",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Physical-Design-Engineer-II_R55216": {
+   "h": "b8671681fe",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-AE--Serdes-Design-IP_R56438": {
+   "h": "f04e344f24",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-AI-Forward-Deployment-Engineer_R54994": {
+   "h": "3abaef7c7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Application-Engineer_R55327-1": {
+   "h": "a497268475",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Application-Engineer_R56171": {
+   "h": "3986e81a34",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Application-Engineer_R56628-1": {
+   "h": "3986e81a34",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer---Layout-Design--_R53821": {
+   "h": "c365a9f3d1",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R49256": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R51660": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R52740": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R54156": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R54971": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R56622": {
+   "h": "39bb6e0514",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R56817": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R56818": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R56819": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R57285": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R57286": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R57403": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R57404-1": {
+   "h": "46dc1dcc7b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Design-Engineer_R57441": {
+   "h": "674e4788bf",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Product-Engineer---DIP_R55731": {
+   "h": "23a88ae535",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Product-Engineer---High-Speed-IP-SerDes_R56168": {
+   "h": "a1a27e229e",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Product-Engineer---Memory-IP_R55723": {
+   "h": "814933f744",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Product-Engineer_R50265": {
+   "h": "d2af49b456",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Product-Engineer_R57397": {
+   "h": "d2af49b456",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Product-Engineer_R57398": {
+   "h": "d2af49b456",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Product-Enigneer---Integrity-3D-IC-Innovus_R56581": {
+   "h": "bb24cd7692",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Program-Manager_R56637": {
+   "h": "923c9ba146",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Software-Engineer---Compiler-Development_R55827": {
+   "h": "0615bfe4ae",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Software-Engineer--Framework-_R56776-1": {
+   "h": "200a578a56",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Software-Engineer--Framework-_R56777-1": {
+   "h": "200a578a56",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Software-Engineer_R40790": {
+   "h": "36c17b0fb8",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Software-Engineer_R55785-1": {
+   "h": "36c17b0fb8",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Solutions-Engineer---AE_R44902": {
+   "h": "8219c01aed",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Principal-Solutions-Engineer_R57233": {
+   "h": "b3715ec310",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Product-Engineer---Multibody-Dynamics--Adams-_R56697": {
+   "h": "9c5e65d86d",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Product-Engineer_R55340-1": {
+   "h": "1722b0dc7c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Product-Engineering-Architect---High-Speed-IP-PHY_R56165": {
+   "h": "684b69fb30",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Product-Engineering-Architect--Computational-Electromagnetics---Signal-Power-Integrity-_R56806-1": {
+   "h": "b34e33c1e9",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Product-Engineering-Architect_R55394": {
+   "h": "58a8ccf6ce",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Product-Engineering-Internship--Electronics-Hardware-Design--Fall-2026-_R54158-2": {
+   "h": "a908482252",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Product-Marketing-Director--Business-Development-Cloud-_R57257-2": {
+   "h": "f3c4070da3",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Product-Marketing-Manager--Clarity-Electromagnetic-_R51954-1": {
+   "h": "599e567234",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Product-Validation-Engineer-II_R57168": {
+   "h": "db0e6e28ec",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Product-Validation-Engineer-II_R57383": {
+   "h": "db0e6e28ec",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Product-validation-engineer-Intern_R45768": {
+   "h": "572bd3ec00",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Program-Coordinator_R56910": {
+   "h": "133ddb812b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:QTM-Intern_R57343-1": {
+   "h": "eac1de0b26",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Quantum-Product-Engineer_R53469": {
+   "h": "4d1611dc29",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:R-D-Certification-Engineer--Cybersecurity-_R56719": {
+   "h": "57ab577f46",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:R-D-Textile-Composite-Modeling-Engineer_R55712": {
+   "h": "cc16388924",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:RF-MW-Principal-Field-Applications-Engineer_R56640": {
+   "h": "4d4f68cbea",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:RTL2GDS-Principal-AE_R56733": {
+   "h": "5f54a32a54",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:STA-Application-Engineer_R57112": {
+   "h": "136d300251",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:STA-Signoff-Flow--Principal-AE_R56906": {
+   "h": "ac13e0af2f",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:SW-Development-and-Release-Operations-Technical-Program-Manager_R56838": {
+   "h": "17c367f63f",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Scientific-Sales-Executive_R54267-1": {
+   "h": "474da8cb50",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Senior-DFT-Engineer_R46228": {
+   "h": "4b871b7665",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Senior-Digital-Verification-Engineer_R57176": {
+   "h": "f7cfadcaa2",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Senior-Principal-Design-Engineer_R57317": {
+   "h": "ceb5fc1750",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Senior-Principal-Software-Engineer_R53133": {
+   "h": "5e4fd2736a",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Senior-Sales-Operations-Analyst_R57624": {
+   "h": "302a00f616",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Senior-Systems-Engineer--HPC-Server-Farm-_R54243": {
+   "h": "49c6d7954d",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineer-II---Agentic-AI---Infrastructure_R56413": {
+   "h": "a1a7e832c6",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineer-II---Physics-AI-Engineer_R55961": {
+   "h": "2c50ebea06",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineer-II--AI-Inhouse-Adoption_R56589": {
+   "h": "878f651e83",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineer-II--DevOps_R57200": {
+   "h": "269b3cf12c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineer-II--Meshing-_R56794-1": {
+   "h": "57e9912819",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineer-II--Postprocessing-_R56796-1": {
+   "h": "f88e5d4674",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineer-II_R56121": {
+   "h": "665606298b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineer-II_R57067-1": {
+   "h": "665606298b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineer-II_R57068-1": {
+   "h": "665606298b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineer-for-SPICE--math-_R53112": {
+   "h": "3b45ee83eb",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1": {
+   "h": "2a7640654c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Software-Engineering-Intern---Circuit-Simulation_R57251-1": {
+   "h": "6023a64059",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Solutions-Architect---AE_R50308": {
+   "h": "8571e2c11e",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Account-Executive-II_R57647": {
+   "h": "e82779bd38",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Account-Technical-Executive-II_R56676-1": {
+   "h": "d54248828b",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Business-Development-Manager---Cloud_R51821": {
+   "h": "5eb4bc2bc1",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Credit---Collections-Analyst_R55939": {
+   "h": "5e2c4256da",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Custom-Silicon-Sales-Executive_R56725": {
+   "h": "f8370ab644",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Demand-Generation-Specialist_R57368": {
+   "h": "486fa1b538",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Education-Application-Engineer_R57568-1": {
+   "h": "539d76d672",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Integrated-Marketing-Specialist_R57394": {
+   "h": "1a09b54229",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Principal-Application-Engineer_R50426": {
+   "h": "67a9a2ee0f",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Principal-Application-Engineer_R57020": {
+   "h": "b7914caebe",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Principal-Design-Engineer_R55242-1": {
+   "h": "3b38dd22db",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Principal-Infrastructure-Software-Engineer_R56364": {
+   "h": "b745060894",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Principal-Inside-Sales-Representative_R55568": {
+   "h": "3106f15b2c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Principal-Product-Engineer---Innovus_R56001": {
+   "h": "1faa291a68",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Principal-Product-Engineer_R54516": {
+   "h": "760c7eeb2d",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Principal-Product-Engineer_R54546-1": {
+   "h": "23f2a222ed",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Principal-Program-Manager_R51622": {
+   "h": "c1487114d8",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Principal-Program-Manager_R55322": {
+   "h": "d4235ef995",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Principal-Software-Engineer_R53051": {
+   "h": "fc05e23679",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Sales-Manager--Ecosystem-Development_R55384": {
+   "h": "2e15321c94",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-System-Sales-Executive-I_R55320": {
+   "h": "fe852e7903",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Systems-Engineer_R56798": {
+   "h": "e3c4ecc4ac",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Systems-Engineer_R56799": {
+   "h": "e3c4ecc4ac",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Sr-Talent-Acquisition-Partner_R56600": {
+   "h": "320d6a811e",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Staff-Sales-Operations-Analyst_R57091": {
+   "h": "c62a3727c1",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Systems-Solutions-Architect_R57101-1": {
+   "h": "c794d32911",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Tensilica-IP---Principal-design-engineer_R57132": {
+   "h": "174a5a1b3a",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:Tensilica-Platform-Marketing_R54725": {
+   "h": "783c644dcc",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:lead-Design-Engineer_R57127": {
+   "h": "86c092d64d",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:lead-Design-Engineer_R57128": {
+   "h": "a8a70ea53c",
+   "ts": "2026-12-25T09:33:03Z"
+  },
+  "cadence:principal-Application-engineer_R55611": {
+   "h": "44a1b9c5c8",
+   "ts": "2026-12-25T09:33:03Z"
+  },
   "delair:0b2cbe69_1b98_44cb_a521_87064dd20c43": {
    "h": "94a3008f19",
    "ts": "2026-12-15T11:05:00Z"
@@ -4004,5 +4848,5 @@
    "ts": "2026-12-15T11:05:00Z"
   }
  },
- "saved_at": "2026-12-25T02:36:52Z"
+ "saved_at": "2026-12-25T09:33:03Z"
 }
