@@ -1,76 +1,76 @@
 {
  "meta": {
   "adzuna": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "airbus": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "aliceandbob": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "alten": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "bosch": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "cadence": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "delair": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "exotec": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "hemeria": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "imt": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "kickmaker": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "kickmaker_lever": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "ledger": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "mks": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "netatmo": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "nxp": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "otis": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "renault": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "rte": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "rtone": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "scalian": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "sodern": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "valeo": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   },
   "verkor": {
-   "last_attempt": "2026-12-26T19:37:16Z"
+   "last_attempt": "2026-12-26T23:03:51Z"
   }
  },
  "pending": {
@@ -84,7 +84,45 @@
   "cadence:Intern-Product-Validation_R56302": 1,
   "cadence:Product-Validation-Intern_R52878": 1,
   "cadence:Product-Validation-Intern_R52879": 1,
-  "cadence:software-engineering-intern_R52210": 1
+  "cadence:software-engineering-intern_R52210": 1,
+  "renault:Automotive-Engineering---Supply-Chain---Stagiaire_JOBREQ_50288260": 1,
+  "renault:Automotive-Engineering--MAINTENANCE---STAGIAIRES-F-H_JOBREQ_50288268": 1,
+  "renault:CS-2027---Stage-BAC-1---Stage-Oprateur-de-Production---H-F_JOBREQ_50280537": 1,
+  "renault:CS-2027-CV-J---Stage-BAC-2-3---Stage-Technicien-Logistique---HSE---H-F_JOBREQ_50289556": 1,
+  "renault:CS-2027-CV-J---Stage-BAC-3---Stage-Charg-des-plans-de-masse-usine-et-du-patrimoine---H-F_JOBREQ_50290852": 1,
+  "renault:CS-2027-CV-J---Stage-BAC-5---Assistant-chef-d-Atelier---H-F_JOBREQ_50280107": 1,
+  "renault:CS26-Bac-5-Data-Analyst--H-F-_JOBREQ_50287110": 1,
+  "renault:CS27----Bac-3---Automaticien_JOBREQ_50281265": 1,
+  "renault:CS27---BAC--2---STAGE---DEPLOIEMENT-DU-DIGITAL-SITE-DE-DOUAI---H-F_JOBREQ_50287300": 1,
+  "renault:CS27---Bac-3---Dessinateur-industriel--H-F-_JOBREQ_50281254": 1,
+  "renault:CS27---Bac-4---Assistant-chef-de-projet-influence--H-F-_JOBREQ_50284921": 1,
+  "renault:CS27---Bac-4-5---Business-Analyst--H-F-_JOBREQ_50271962": 1,
+  "renault:CS27---Bac-5---Stage-Gestion-de-projet-Agile-PLM-et-outillage-IA-associ--H-F-_JOBREQ_50283320": 1,
+  "renault:CS27---STAGE---BAC-4-5---Cadrage-amont-des-liaisons-au-sols-par-approche-data-science---H-F_JOBREQ_50290791": 1,
+  "renault:CS27---STAGE---Bac-4-5---Ingnieur-Knowledge-Management--Digital-Workplace---Data-Gouvernance---H-F_JOBREQ_50279574": 1,
+  "renault:CS27---STAGE---Bac-5---Modle-de-Cot-Outillage-Fournisseur---H-F_JOBREQ_50276420": 1,
+  "renault:CS27---Stage---BAC--5---Architecte-3Dx-Process--H-F-_JOBREQ_50275141": 1,
+  "renault:CS27---Stage---Bac--4-5---Charg-e--de-Communication--H-F-_JOBREQ_50282577": 1,
+  "renault:CS27---Stage---Bac-4-5---Assistant-e--HRBP-Manufacturing--H-F-_JOBREQ_50285695": 1,
+  "renault:CS27---Stage---Bac-5----Assistant-chef-de-produit--H-F-_JOBREQ_50277234": 1,
+  "renault:CS27--Stage---BAC-5----Consultant-en-stratgie-et-management---H-F_JOBREQ_50278311": 1,
+  "renault:CS27-BAC-4-5-Stage-charg-de-communication-H-F_JOBREQ_50273418": 1,
+  "renault:CS27-BAC-5---Stage---Energie-et-environnement--H-F-_JOBREQ_50282041": 1,
+  "renault:CS27-Bac-5---Stage-Ingnieur-IA--DATA-et-Digitalisation-des-outils-d-intgration-EE--H-F-_JOBREQ_50280062": 1,
+  "renault:CS27-Bac-5---Stage-Ingnieur-System-Identification--H-F-_JOBREQ_50279376": 1,
+  "renault:Charg-d-tudes-statistiques---Bac-5--H-F-_JOBREQ_50287496": 1,
+  "renault:Comptable-junior--Stagiaire-PFE-_JOBREQ_50288927": 1,
+  "renault:Direction-Achats-Stage-PFE--H-F-_JOBREQ_50289043": 1,
+  "renault:STAGE-PFA--Observation-ou-d-initiation--BAC-2-3-4-5_JOBREQ_50291922": 1,
+  "renault:STAGE-PFE-BAC-2--BAC-5-ARCHITECTE-RSEAUX-TELECOM_JOBREQ_50289611": 1,
+  "renault:Stage-Fin-d-Etude_JOBREQ_50289065": 1,
+  "renault:Stage-PFE-IS-IT_JOBREQ_50292174": 1,
+  "renault:Stage-PFE-PFA---Process-Engineering---Bac-5-en-prparation---Gnie-industriel---Gnie-mcanique---IA---Automatisme_JOBREQ_50291630": 1,
+  "renault:Stage-PFE-dpartement-Logistique-Industrielle_JOBREQ_50291007": 1,
+  "renault:Stage-Renault-industrie-acadmie_JOBREQ_50289609": 1,
+  "renault:Stage-au-sein-dpartement-Tlerie_JOBREQ_50289605": 1,
+  "renault:Stage-en-RSE_JOBREQ_50290851": 1,
+  "renault:Stage-international---BAC-5---Ingnieur-Matriaux-et-Environnement--H-F-_JOBREQ_50284397": 1
  },
  "rejected": {
   "aliceandbob:077df214-a37c-4b56-96c3-c7696994cd40": {
@@ -330,6 +368,22 @@
   "alten:744000164544689": {
    "h": "bd025d9087",
    "ts": "2026-12-15T11:05:00Z"
+  },
+  "alten:744000164853421": {
+   "h": "1b95d92762",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "alten:744000164853789": {
+   "h": "3c96019e4c",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "alten:744000164853810": {
+   "h": "5fa7fcf1c7",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "alten:744000164854299": {
+   "h": "2662f049ad",
+   "ts": "2026-12-26T23:03:51Z"
   },
   "alten:744000164855589": {
    "h": "dc3cf457c2",
@@ -595,10 +649,6 @@
    "h": "eaebee2f72",
    "ts": "2026-12-15T11:05:00Z"
   },
-  "alten:744000166906749": {
-   "h": "058466073a",
-   "ts": "2026-12-15T11:05:00Z"
-  },
   "alten:744000166907150": {
    "h": "eaebee2f72",
    "ts": "2026-12-15T11:05:00Z"
@@ -746,18 +796,6 @@
   "alten:744000167619449": {
    "h": "d9419e3b2d",
    "ts": "2026-12-17T09:56:45Z"
-  },
-  "alten:744000167634679": {
-   "h": "0ae816de9b",
-   "ts": "2026-12-17T16:26:34Z"
-  },
-  "alten:744000167636069": {
-   "h": "c2551e04f3",
-   "ts": "2026-12-17T16:26:34Z"
-  },
-  "alten:744000167637089": {
-   "h": "553fdddbc1",
-   "ts": "2026-12-17T16:26:34Z"
   },
   "alten:744000167662754": {
    "h": "abd1713113",
@@ -4575,6 +4613,178 @@
    "h": "c296c7abb4",
    "ts": "2026-12-15T13:54:04Z"
   },
+  "renault:AP26---BAC--5---Charg-environnement--H-F-_JOBREQ_50247674": {
+   "h": "f5e78828e5",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:AP26---Bac-Pro---Conducteur-trice--d-Installations-H-F_JOBREQ_50247192": {
+   "h": "c4a38b11c2",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:AP26---BacPro---Agent-de-prvention-et-scurit---H-F_JOBREQ_50248919": {
+   "h": "ec754af2e0",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS-BAC-4-DATA-ANALYST---PROJECT-MANAGER---Assistant-SENIOR-MANAGER-Ventes-Directes-BtoB-France---H-F-_JOBREQ_50278794": {
+   "h": "5e8028548c",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS26---Bac-5---Ingnieur-Sant-Scurit-EIF---H-F_JOBREQ_50282304": {
+   "h": "d17cdb7294",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS26-BAC-5-finance-data-analyst-Usine-de-Clon-F-H_JOBREQ_50284394": {
+   "h": "5ec8d8ccf4",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC--5---Charg-de-projet-Transformation-Digital-40--H-F-_JOBREQ_50272746": {
+   "h": "d53344f8b6",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC--5---Ingnieur-Transformation-Digitale--H-F-_JOBREQ_50272018": {
+   "h": "3fa89df747",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC--5---Network-Strategy--H-F-_JOBREQ_50271634": {
+   "h": "3ca03381fa",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC--5---Pilote-innovation-et-digitalisation---H-F_JOBREQ_50282098": {
+   "h": "0b39fc63bb",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC--5---Pilote-innovation-et-digitalisation---H-F_JOBREQ_50289284": {
+   "h": "0b39fc63bb",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC-2--3---Accompagner-le-dploiement-du-plan-de-performance-outil-coupant-du-Dpartement-Usinage---H-F_JOBREQ_50289578": {
+   "h": "72479c2b84",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC-4--5---Plan-d-action-canicule-sur-les-process-d-usinage---Usine-de-Clon---F-H_JOBREQ_50290145": {
+   "h": "6d55f0487c",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC-4-BAC-5---Charg-e--d-animation-et-d-intgration-RH--H-F-_JOBREQ_50291293": {
+   "h": "34499ade82",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC-5---Accompagner-le-dploiement-du-plan-de-performance-outil-coupant-du-Dpartement-Usinage---H-F_JOBREQ_50289586": {
+   "h": "7a01916e35",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC-5---Assistant-Marketing-produit-importateurs--H-F-_JOBREQ_50278023": {
+   "h": "5870eb2cae",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC-5---Automobile-2035---l-IA-et-la-data-au-service-des-projections-CO--du-march---H-F_JOBREQ_50285186": {
+   "h": "358c677453",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---BAC-5---DATA-IA-DIGITALISATION-et-EXPLOITATION-de-base-de-donnes-ingnierie-AUTOMOBILE--Chassis--montage-de-roue----H-F_JOBREQ_50284788": {
+   "h": "8483de417d",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---Bac-3---Prventeur-Sant-Scurit---Risques-Chimiques---H-F_JOBREQ_50283866": {
+   "h": "ade6268806",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---Bac-5---Analyse-Technico-conomique-des-lectroniques-de-Puissance-pour-Vhicules-lectriques-et-Hybrides--H-F_JOBREQ_50281043": {
+   "h": "bdfd995228",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---Bac-5---Chef-de-projet-Art-et-Mcnat--H-F-_JOBREQ_50274341": {
+   "h": "ffc661ab37",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---Bac-5---Data-Ingnieur---H-F_JOBREQ_50274187": {
+   "h": "0a84630eac",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---Bac-5---Ingnierie-Aprs-vente-Capitalisation-Diagnostic-Vhicule---H-F_JOBREQ_50284516": {
+   "h": "36eff3db7f",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---Bac-5-Assistant-Marketing-Communication-International--H-F-_JOBREQ_50285246": {
+   "h": "38c915b3ab",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---Modeleur-Numrique-Cratif--H-F-_JOBREQ_50277372": {
+   "h": "bd7b12d7b2",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---Stage---Bac-5---Charg-e--de-communication-interne-et-vnementielle---Intelligence-artificielle--H-F-_JOBREQ_50281730": {
+   "h": "96228af4be",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27---Stage---Bac-5---Communication-Tech---Content---Social-Media--H-F-_JOBREQ_50277440": {
+   "h": "1e4ff2d121",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27--Bac-4-5---Data-Analyst---H-F_JOBREQ_50280964": {
+   "h": "ad455e421f",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-BAC-2--3-Com-2-Usine-de-Clon-F-H_JOBREQ_50286179": {
+   "h": "45eab7dcd0",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-BAC-2-Dveloppeur-Web--H-F-_JOBREQ_50284081": {
+   "h": "71f178a776",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-BAC-2-Mission-HSE-et-amlioration-des-moyens-de-mesures_JOBREQ_50273336": {
+   "h": "0bca4f8fce",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-BAC-3-4-LOG-INDUS-Digital-Flux-Usine-de-Clon-F-H_JOBREQ_50286599": {
+   "h": "8411843c82",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-BAC-3-Consolidation-cartelette-atelier-Usine-de-Clon-F-H_JOBREQ_50288205": {
+   "h": "3be0c5c33a",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-BAC-4-5---Dveloppeur-Full-Stack-Digital---Outils-Mtiers--H-F-_JOBREQ_50279415": {
+   "h": "ea47d20a3b",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-BAC-4-Digital-ingnierie-Usine-de-Clon-F-H_JOBREQ_50283518": {
+   "h": "b6d00339ba",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-BAC-5---Dveloppement-d-un-systme-agentique-de-monitoring-continu-de-la-qualit-du-code--H-F-_JOBREQ_50284069": {
+   "h": "ec8b88af48",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-BAC-5---Ingnieur-crash--H-F-_JOBREQ_50274538": {
+   "h": "2e0f114506",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-BAC-5---Pilotage-de-la-transformation-digitale--H-F-_JOBREQ_50274066": {
+   "h": "3cfaf44c3a",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-BAC-5-Ass-batterie-EV-Usine-de-Clon-F-H_JOBREQ_50283507": {
+   "h": "ba8c90582d",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:CS27-CVJ-Bac-5--DataScientist---Optimisation-de-l-outil-de-dimensionnement-des-plans-de-validation-bass-sur-la-connaissance-client--H-F-_JOBREQ_50273098": {
+   "h": "0cf4406a74",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:Expert-Buyer---Electronics-Technologies--M-F-_JOBREQ_50280286": {
+   "h": "340e8bbc5e",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:Ingnieur-calcul-et-simulation-suspension-Moteur_JOBREQ_50267961": {
+   "h": "4b12d94fe7",
+   "ts": "2026-12-26T23:03:51Z"
+  },
+  "renault:VIE-Chine---Software-Buyer-H-F_JOBREQ_50291635": {
+   "h": "fc9ba745fe",
+   "ts": "2026-12-26T23:03:51Z"
+  },
   "rte:744000107683435": {
    "h": "9765cf0e21",
    "ts": "2026-12-15T13:54:04Z"
@@ -4832,5 +5042,5 @@
    "ts": "2026-12-15T11:05:00Z"
   }
  },
- "saved_at": "2026-12-26T19:37:16Z"
+ "saved_at": "2026-12-26T23:03:51Z"
 }

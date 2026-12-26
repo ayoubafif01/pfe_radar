@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:33:03Z",
+ "generated_at": "2026-12-26T23:03:51Z",
  "offers": [
   {
    "closed_at": null,
@@ -388,6 +388,28 @@
    "title": "Internship in Stretchable Electronics & Optics for Artificial Skin Demonstrators - 4 to 6 months",
    "url": "https://institutminestelecom.recruitee.com/o/internship-in-stretchable-electronics-optics-for-artificial-skin-demonstrators-4-to-6-months",
    "y2027": true
+  },
+  {
+   "closed_at": null,
+   "company": "Renault Group",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-26T23:03:51Z",
+   "fp": "313201db9f82faca",
+   "id": "renault:CS27-BAC-5---Stage---Data-Scientist--H-F-_JOBREQ_50285894",
+   "location": "Guyancourt",
+   "notified_at": null,
+   "published": "2026-12-14T23:03:51Z",
+   "score": 2,
+   "snippet": "Company RENAULT s.a.s. Job Description Contexte et environnement de travail : A la direction de la Qualité, au sein de l’Incidentologie, vous rejoindrez une équipe dédiée à l'amélioration continue de la gestion des incidents, visant l’excellence opérationnelle et la satisfaction de nos clients. Véritable carrefour entr…",
+   "source": "renault",
+   "tags": [
+    "firmware",
+    "embarqué"
+   ],
+   "title": "CS27 BAC+5 - Stage - Data Scientist (H/F)",
+   "url": "https://alliancewd.wd3.myworkdayjobs.com/fr-FR/renault-group-careers/job/Guyancourt/CS27-BAC-5---Stage---Data-Scientist--H-F-_JOBREQ_50285894",
+   "y2027": false
   },
   {
    "closed_at": null,
