@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:03:51Z",
+ "generated_at": "2026-12-27T16:34:08Z",
  "offers": [
   {
    "closed_at": null,
@@ -45,6 +45,28 @@
    ],
    "title": "STAGE : Développement banc de test cartes électroniques",
    "url": "https://hemeriagroup.recruitee.com/o/stage-developpement-banc-de-test-cartes-electroniques",
+   "y2027": false
+  },
+  {
+   "closed_at": null,
+   "company": "Valeo",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-27T16:34:08Z",
+   "fp": "d35ed9972acd9a07",
+   "id": "valeo:Stage-Ingnieur-R-D---Traitement-du-Signal---Algorithmique-Embarque--H-F-_REQ2026084805",
+   "location": "Créteil",
+   "notified_at": null,
+   "published": "2026-12-21T16:34:08Z",
+   "score": 4,
+   "snippet": "Valeo is a tech global company, designing breakthrough solutions to reinvent the mobility. We are an automotive supplier partner to automakers and new mobility actors worldwide. Our vision? Invent a greener and more secured mobility, thanks to solutions focusing on intuitive driving and reducing CO2 emissions. We are l…",
+   "source": "valeo",
+   "tags": [
+    "firmware",
+    "embarqué"
+   ],
+   "title": "Stage Ingénieur R&D - Traitement du Signal & Algorithmique Embarquée (H/F)",
+   "url": "https://valeo.wd3.myworkdayjobs.com/fr-FR/valeo_jobs/job/Crteil/Stage-Ingnieur-R-D---Traitement-du-Signal---Algorithmique-Embarque--H-F-_REQ2026084805",
    "y2027": false
   },
   {
@@ -413,6 +435,27 @@
   },
   {
    "closed_at": null,
+   "company": "Valeo",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-27T16:34:08Z",
+   "fp": "2525a542b54231ff",
+   "id": "valeo:Stage---Laboratoire-Mtrologie-CEM_REQ2026069232",
+   "location": "Étaples",
+   "notified_at": null,
+   "published": "2026-12-11T16:34:08Z",
+   "score": 3,
+   "snippet": "Valeo is a tech global company, designing breakthrough solutions to reinvent the mobility. We are an automotive supplier partner to automakers and new mobility actors worldwide. Our vision? Invent a greener and more secured mobility, thanks to solutions focusing on intuitive driving and reducing CO2 emissions. We are l…",
+   "source": "valeo",
+   "tags": [
+    "hardware"
+   ],
+   "title": "Stage - Laboratoire Métrologie CEM",
+   "url": "https://valeo.wd3.myworkdayjobs.com/fr-FR/valeo_jobs/job/taples/Stage---Laboratoire-Mtrologie-CEM_REQ2026069232",
+   "y2027": false
+  },
+  {
+   "closed_at": null,
    "company": "Exotec (robotique d'entrepôt)",
    "contract": "Temporary",
    "defense": "no",
@@ -430,6 +473,51 @@
    ],
    "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
    "url": "https://apply.workable.com/j/E45238F415",
+   "y2027": false
+  },
+  {
+   "closed_at": null,
+   "company": "Valeo",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-27T16:34:08Z",
+   "fp": "d26e22679ab9f25b",
+   "id": "valeo:STAGIAIRE-INGENIEUR-E--VALIDATION-SYSTEME---H-F_REQ2026083746",
+   "location": "Annemasse",
+   "notified_at": null,
+   "published": "2026-12-09T16:34:08Z",
+   "score": 3,
+   "snippet": "Valeo is a tech global company, designing breakthrough solutions to reinvent the mobility. We are an automotive supplier partner to automakers and new mobility actors worldwide. Our vision? Invent a greener and more secured mobility, thanks to solutions focusing on intuitive driving and reducing CO2 emissions. We are l…",
+   "source": "valeo",
+   "tags": [
+    "embarqué",
+    "hardware",
+    "robotique"
+   ],
+   "title": "STAGIAIRE INGENIEUR(E) VALIDATION SYSTEME - H/F",
+   "url": "https://valeo.wd3.myworkdayjobs.com/fr-FR/valeo_jobs/job/Annemasse/STAGIAIRE-INGENIEUR-E--VALIDATION-SYSTEME---H-F_REQ2026083746",
+   "y2027": true
+  },
+  {
+   "closed_at": null,
+   "company": "Valeo",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-27T16:34:08Z",
+   "fp": "03c36bbfee72c111",
+   "id": "valeo:Stage-de-Recherche---Reprsentations-Gomtriques-pour-la-Dtection-d-Objets-3D-Intermodale--F-H-_REQ2026084309",
+   "location": "Créteil",
+   "notified_at": null,
+   "published": "2026-12-08T16:34:08Z",
+   "score": 2,
+   "snippet": "Valeo is a tech global company, designing breakthrough solutions to reinvent the mobility. We are an automotive supplier partner to automakers and new mobility actors worldwide. Our vision? Invent a greener and more secured mobility, thanks to solutions focusing on intuitive driving and reducing CO2 emissions. We are l…",
+   "source": "valeo",
+   "tags": [
+    "hardware",
+    "robotique"
+   ],
+   "title": "Stage de Recherche : Représentations Géométriques pour la Détection d'Objets 3D Intermodale (F/H)",
+   "url": "https://valeo.wd3.myworkdayjobs.com/fr-FR/valeo_jobs/job/Crteil/Stage-de-Recherche---Reprsentations-Gomtriques-pour-la-Dtection-d-Objets-3D-Intermodale--F-H-_REQ2026084309",
    "y2027": false
   },
   {
@@ -564,6 +652,28 @@
    ],
    "title": "AI Transformation Associate Intern for Marketing",
    "url": "https://cadence.wd1.myworkdayjobs.com/fr-FR/External_Careers/job/CESSON-SEVIGNE-01/AI-Transformation-Associate-Intern-for-Marketing_R57392-1",
+   "y2027": true
+  },
+  {
+   "closed_at": null,
+   "company": "Valeo",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-27T16:34:08Z",
+   "fp": "27f68c30f30da345",
+   "id": "valeo:Stagiaire-Supply-Chain---Stock-Optimization-Specialist-H-F_REQ2026082510",
+   "location": "Annemasse",
+   "notified_at": null,
+   "published": "2026-11-27T16:34:08Z",
+   "score": 2,
+   "snippet": "Valeo is a tech global company, designing breakthrough solutions to reinvent the mobility. We are an automotive supplier partner to automakers and new mobility actors worldwide. Our vision? Invent a greener and more secured mobility, thanks to solutions focusing on intuitive driving and reducing CO2 emissions. We are l…",
+   "source": "valeo",
+   "tags": [
+    "firmware",
+    "hardware"
+   ],
+   "title": "Stagiaire Supply Chain & Stock Optimization Specialist H/F",
+   "url": "https://valeo.wd3.myworkdayjobs.com/fr-FR/valeo_jobs/job/Annemasse/Stagiaire-Supply-Chain---Stock-Optimization-Specialist-H-F_REQ2026082510",
    "y2027": true
   },
   {
