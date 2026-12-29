@@ -1,76 +1,76 @@
 {
  "meta": {
   "adzuna": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "airbus": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "aliceandbob": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "alten": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "bosch": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "cadence": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "delair": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "exotec": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "hemeria": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "imt": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "kickmaker": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "kickmaker_lever": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "ledger": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "mks": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "netatmo": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "nxp": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "otis": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "renault": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "rte": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "rtone": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "scalian": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "sodern": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "valeo": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   },
   "verkor": {
-   "last_attempt": "2026-12-29T10:03:42Z"
+   "last_attempt": "2026-12-29T18:04:30Z"
   }
  },
  "pending": {
@@ -239,6 +239,10 @@
    "h": "0307f829e7",
    "ts": "2026-12-17T20:43:19Z"
   },
+  "aliceandbob:bd6587de-67d7-4555-bae0-9153cff11a5d": {
+   "h": "cb837cfa97",
+   "ts": "2026-12-29T18:04:30Z"
+  },
   "aliceandbob:be7c36c0-8c8c-4f14-adfb-3fc3155453fe": {
    "h": "7631f6e045",
    "ts": "2026-12-15T13:43:29Z"
@@ -254,6 +258,10 @@
   "aliceandbob:c769f01e-6988-4f8d-96e6-8f4e2a760acb": {
    "h": "9208585843",
    "ts": "2026-12-15T13:43:29Z"
+  },
+  "aliceandbob:c98085a6-0045-4bad-971d-e668d97513c3": {
+   "h": "89761ddb62",
+   "ts": "2026-12-29T18:04:30Z"
   },
   "aliceandbob:ce152032-bbb4-4be3-b79b-1e9f1845e6ef": {
    "h": "6f35179327",
@@ -398,10 +406,6 @@
   "alten:744000164544689": {
    "h": "bd025d9087",
    "ts": "2026-12-15T11:05:00Z"
-  },
-  "alten:744000164855589": {
-   "h": "dc3cf457c2",
-   "ts": "2026-12-25T02:36:52Z"
   },
   "alten:744000164984259": {
    "h": "1fbe249643",
@@ -657,10 +661,6 @@
   },
   "alten:744000166697809": {
    "h": "d7c07f10b2",
-   "ts": "2026-12-15T11:05:00Z"
-  },
-  "alten:744000166905823": {
-   "h": "eaebee2f72",
    "ts": "2026-12-15T11:05:00Z"
   },
   "alten:744000166907150": {
@@ -2391,6 +2391,18 @@
    "h": "486a578071",
    "ts": "2026-12-28T19:21:41Z"
   },
+  "alten:744000169210340": {
+   "h": "b3e6420f70",
+   "ts": "2026-12-29T18:04:30Z"
+  },
+  "alten:744000169210389": {
+   "h": "6cbb133f8c",
+   "ts": "2026-12-29T18:04:30Z"
+  },
+  "alten:744000169231519": {
+   "h": "eaebee2f72",
+   "ts": "2026-12-29T18:04:30Z"
+  },
   "bosch:743999974089341": {
    "h": "7ee643a047",
    "ts": "2026-12-15T13:43:29Z"
@@ -3323,6 +3335,10 @@
    "h": "9ab2455d98",
    "ts": "2026-12-15T11:05:00Z"
   },
+  "exotec:020D8021B1": {
+   "h": "bb68cf6585",
+   "ts": "2026-12-29T18:04:30Z"
+  },
   "exotec:0313541D4B": {
    "h": "68520bddae",
    "ts": "2026-12-15T13:43:29Z"
@@ -3371,10 +3387,6 @@
    "h": "467dc7a510",
    "ts": "2026-12-15T13:43:29Z"
   },
-  "exotec:298D7C7DB7": {
-   "h": "71213ffb9a",
-   "ts": "2026-12-16T04:58:49Z"
-  },
   "exotec:2A30C3D886": {
    "h": "950c7b567f",
    "ts": "2026-12-15T13:43:29Z"
@@ -3417,10 +3429,6 @@
   },
   "exotec:4C211EDFEC": {
    "h": "950c7b567f",
-   "ts": "2026-12-15T13:43:29Z"
-  },
-  "exotec:4C2D2274A8": {
-   "h": "0be7302537",
    "ts": "2026-12-15T13:43:29Z"
   },
   "exotec:53AAA48C7F": {
@@ -4255,6 +4263,10 @@
    "h": "bba048eccb",
    "ts": "2026-12-20T17:54:22Z"
   },
+  "mks:Accounts-Receivable-Specialist--m-f-d-_R24389": {
+   "h": "f05b2d47a5",
+   "ts": "2026-12-29T18:04:30Z"
+  },
   "mks:Architecte-Systme-Mcatronique-h-f_R19131-1": {
    "h": "ef10f81067",
    "ts": "2026-12-24T22:01:37Z"
@@ -4391,9 +4403,9 @@
    "h": "f32319ff8d",
    "ts": "2026-12-20T17:54:22Z"
   },
-  "mks:General-Ledger-Specialist_R23223-1": {
-   "h": "02ab7fef65",
-   "ts": "2026-12-20T17:54:22Z"
+  "mks:General-Ledger-Intern--6-months-_R20363": {
+   "h": "170dec020f",
+   "ts": "2026-12-29T18:04:30Z"
   },
   "mks:Global-E-Invoicing-Manager--m-f-d-_R24519": {
    "h": "19e6c1004e",
@@ -4487,6 +4499,10 @@
    "h": "a75530ebbd",
    "ts": "2026-12-20T17:54:22Z"
   },
+  "mks:Plant-Controller_R23955-1": {
+   "h": "444964fd99",
+   "ts": "2026-12-29T18:04:30Z"
+  },
   "mks:Principal-Architect---SAP-Basis_R20878": {
    "h": "b5315bbd9c",
    "ts": "2026-12-20T17:54:22Z"
@@ -4530,6 +4546,10 @@
   "mks:Responsable-production-h-f_R23640": {
    "h": "a9e123c3db",
    "ts": "2026-12-20T17:54:22Z"
+  },
+  "mks:SAP-Engineer---Developer_R25250": {
+   "h": "38b1fb7dae",
+   "ts": "2026-12-29T18:04:30Z"
   },
   "mks:Sales-Director_R24952": {
    "h": "0df488fd86",
@@ -4596,8 +4616,8 @@
    "ts": "2026-12-20T17:54:22Z"
   },
   "mks:Travel-and-expenses-specialist_R24878": {
-   "h": "ef067795ad",
-   "ts": "2026-12-24T22:01:37Z"
+   "h": "f70dbccca9",
+   "ts": "2026-12-29T18:04:30Z"
   },
   "mks:Usineur-Usineuse-h-f_R23054-1": {
    "h": "574e902c06",
@@ -4625,10 +4645,6 @@
   },
   "mks:XMLNAME-2027-Spring-Industrial-Engineer-Undergraduate-Intern_R20589": {
    "h": "03f118fb4a",
-   "ts": "2026-12-20T17:54:22Z"
-  },
-  "mks:XMLNAME-2027-Spring-Software-Engineer-Undergraduate-Intern_R20637": {
-   "h": "7bc0e2b7d5",
    "ts": "2026-12-20T17:54:22Z"
   },
   "netatmo:744000136020589": {
@@ -5360,5 +5376,5 @@
    "ts": "2026-12-15T11:05:00Z"
   }
  },
- "saved_at": "2026-12-29T10:03:42Z"
+ "saved_at": "2026-12-29T18:04:30Z"
 }
