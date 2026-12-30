@@ -1,76 +1,76 @@
 {
  "meta": {
   "adzuna": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "airbus": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "aliceandbob": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "alten": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "bosch": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "cadence": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "delair": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "exotec": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "hemeria": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "imt": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "kickmaker": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "kickmaker_lever": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "ledger": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "mks": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "netatmo": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "nxp": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "otis": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "renault": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "rte": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "rtone": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "scalian": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "sodern": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "valeo": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   },
   "verkor": {
-   "last_attempt": "2026-12-30T11:40:14Z"
+   "last_attempt": "2026-12-30T18:44:18Z"
   }
  },
  "pending": {
@@ -3399,10 +3399,6 @@
    "h": "6d31e7933f",
    "ts": "2026-12-15T13:43:29Z"
   },
-  "exotec:3E3EFDFC0F": {
-   "h": "498b9b1b10",
-   "ts": "2026-12-15T13:43:29Z"
-  },
   "exotec:4090C5973F": {
    "h": "54e502a921",
    "ts": "2026-12-15T13:43:29Z"
@@ -5364,5 +5360,5 @@
    "ts": "2026-12-15T11:05:00Z"
   }
  },
- "saved_at": "2026-12-30T11:40:14Z"
+ "saved_at": "2026-12-30T18:44:18Z"
 }
