@@ -1,76 +1,76 @@
 {
  "meta": {
   "adzuna": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "airbus": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "aliceandbob": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "alten": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "bosch": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "cadence": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "delair": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "exotec": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "hemeria": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "imt": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "kickmaker": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "kickmaker_lever": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "ledger": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "mks": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "netatmo": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "nxp": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "otis": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "renault": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "rte": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "rtone": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "scalian": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "sodern": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "valeo": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   },
   "verkor": {
-   "last_attempt": "2026-12-30T18:44:18Z"
+   "last_attempt": "2026-12-31T00:10:35Z"
   }
  },
  "pending": {
@@ -123,36 +123,30 @@
   "renault:Stage-au-sein-dpartement-Tlerie_JOBREQ_50289605": 1,
   "renault:Stage-en-RSE_JOBREQ_50290851": 1,
   "renault:Stage-international---BAC-5---Ingnieur-Matriaux-et-Environnement--H-F-_JOBREQ_50284397": 1,
-  "valeo:Offre-de-stage---Assistant-e--Assurance-Qualit-R-D---QMS--H-F-_REQ2026084048-1": 1,
-  "valeo:Offre-de-stage---Dploiement-d-outils-d-IA-pour-la-Conception-3D_REQ2026084154-1": 1,
-  "valeo:STAGE---Charg-e--de-Communication---Marketing--H-F----INTERNSHIP---Communication---Marketing-Officer--M-F-_REQ2026083180": 1,
-  "valeo:STAGIAIRE-INGENIEUR-EN-PROJECT-QUALITY-LAUNCH---H-F_REQ2026081281-8": 1,
-  "valeo:Stage---Contrleur-de-Gestion-Achats---Product-Line--F-H-_REQ2026083597-1": 1,
-  "valeo:Stage---Design-mcatronique-et-thermique-pour-un-nouveau-module-de-puissance_REQ2026081697": 1,
-  "valeo:Stage---Dveloppeur-mobile-Unity---C-_REQ2026082997": 1,
-  "valeo:Stage---Ingnieur-Quantum-Computing--F-H-_REQ2026083587": 1,
-  "valeo:Stage---Innovation-Lab-Designer---AI---Creative-Exploration--F-H-_REQ2026083750-1": 1,
-  "valeo:Stage---Innovation-Lab-Designer---Experience---DesignOps--F-H-_REQ2026083747": 1,
-  "valeo:Stage---Innovation-Project-Manager---InnoCoRe--F-H-_REQ2026084018": 1,
-  "valeo:Stage-AI-Engineer---Agents-IA---LLM--H-F-_REQ2026084308": 1,
-  "valeo:Stage-Assemblage-HV-Qualit_REQ2026082055": 1,
-  "valeo:Stage-Ingnieur---Automatisation-et-simulation-photomtrique-pour-Systmes-Head-Up-Display--F-H-_REQ2026083745": 1,
-  "valeo:Stage-Ingnieur-Dveloppement-Logiciel-IA---Sim-to-Real---Innovation-ADAS--F-H-_REQ2026084013": 1,
-  "valeo:Stage-Ingnieur-Dveloppement-Produit_REQ2026082260": 1,
-  "valeo:Stage-Ingnieur-IA---Imitation-Learning---Conduite-Autonome--F-H-_REQ2026084016": 1,
-  "valeo:Stage-Ingnieur-Qualit---IA---Solutions-Agentiques-et-Automatisation--F-H-_REQ2026084011": 1,
-  "valeo:Stage-Ingnieur-System--Communication-par-Satellites--F-H-_REQ2026083784": 1,
-  "valeo:Stage-Ingnieur-System--Connectivity---AI--F-H-_REQ2026083786": 1,
-  "valeo:Stage-Ingnieur-Tooling---Design---Construction-de-Banc-de-Test-HIL-ADAS--F-H-_REQ2026083783": 1,
-  "valeo:Stage-amlioration-continue-et-systme-de-production_REQ2026083292": 1,
-  "valeo:Stage-de-Recherche---IA-Agentique---Compression-de-Modles-Edge-AI--F-H-_REQ2026084020": 1,
-  "valeo:Stage-de-dveloppement-des-comptences-de-nos-collaborateurs--F-H-_REQ2026084322": 1,
-  "valeo:Stage-de-fin-d-tudes-en-ingnierie---industrialisation_REQ2026084545": 1,
-  "valeo:Stagiaire---Cration-et-standardisation-d-outils-IA-pour-la-Sret-de-Fonctionnement-F-H_REQ2026083853": 1,
-  "valeo:Stagiaire-Ingnieur-Conception-Optomcanique_REQ2026082521": 1,
-  "valeo:Stagiaire-Projet-H-F_REQ2025058759": 1,
-  "valeo:Stagiaire-Qualit-Production_REQ2026070053": 1,
-  "valeo:Stagiaire-ingnieur-en-instrumentation--F-H-_REQ2026084249": 1
+  "valeo:Offre-de-stage---Assistant-e--Assurance-Qualit-R-D---QMS--H-F-_REQ2026084048-1": 2,
+  "valeo:Offre-de-stage---Dploiement-d-outils-d-IA-pour-la-Conception-3D_REQ2026084154-1": 2,
+  "valeo:STAGE---Charg-e--de-Communication---Marketing--H-F----INTERNSHIP---Communication---Marketing-Officer--M-F-_REQ2026083180": 2,
+  "valeo:STAGIAIRE-INGENIEUR-EN-PROJECT-QUALITY-LAUNCH---H-F_REQ2026081281-8": 2,
+  "valeo:Stage---Contrleur-de-Gestion-Achats---Product-Line--F-H-_REQ2026083597-1": 2,
+  "valeo:Stage---Innovation-Lab-Designer---AI---Creative-Exploration--F-H-_REQ2026083750-1": 2,
+  "valeo:Stage---Innovation-Lab-Designer---Experience---DesignOps--F-H-_REQ2026083747": 2,
+  "valeo:Stage---Innovation-Project-Manager---InnoCoRe--F-H-_REQ2026084018": 2,
+  "valeo:Stage-AI-Engineer---Agents-IA---LLM--H-F-_REQ2026084308": 2,
+  "valeo:Stage-Ingnieur---Automatisation-et-simulation-photomtrique-pour-Systmes-Head-Up-Display--F-H-_REQ2026083745": 2,
+  "valeo:Stage-Ingnieur-Dveloppement-Logiciel-IA---Sim-to-Real---Innovation-ADAS--F-H-_REQ2026084013": 2,
+  "valeo:Stage-Ingnieur-IA---Imitation-Learning---Conduite-Autonome--F-H-_REQ2026084016": 2,
+  "valeo:Stage-Ingnieur-Qualit---IA---Solutions-Agentiques-et-Automatisation--F-H-_REQ2026084011": 2,
+  "valeo:Stage-Ingnieur-System--Communication-par-Satellites--F-H-_REQ2026083784": 2,
+  "valeo:Stage-Ingnieur-System--Connectivity---AI--F-H-_REQ2026083786": 2,
+  "valeo:Stage-Ingnieur-Tooling---Design---Construction-de-Banc-de-Test-HIL-ADAS--F-H-_REQ2026083783": 2,
+  "valeo:Stage-de-Recherche---IA-Agentique---Compression-de-Modles-Edge-AI--F-H-_REQ2026084020": 2,
+  "valeo:Stage-de-dveloppement-des-comptences-de-nos-collaborateurs--F-H-_REQ2026084322": 2,
+  "valeo:Stage-de-fin-d-tudes-en-ingnierie---industrialisation_REQ2026084545": 2,
+  "valeo:Stagiaire---Cration-et-standardisation-d-outils-IA-pour-la-Sret-de-Fonctionnement-F-H_REQ2026083853": 2,
+  "valeo:Stagiaire-Ingnieur-Conception-Optomcanique_REQ2026082521": 2,
+  "valeo:Stagiaire-Projet-H-F_REQ2025058759": 2,
+  "valeo:Stagiaire-Qualit-Production_REQ2026070053": 2,
+  "valeo:Stagiaire-ingnieur-en-instrumentation--F-H-_REQ2026084249": 2
  },
  "rejected": {
   "aliceandbob:03081f33-f6f5-4a8a-8df0-e9b16bc143d6": {
@@ -395,9 +389,29 @@
    "h": "97065b82a1",
    "ts": "2026-12-15T11:05:00Z"
   },
-  "alten:744000164544689": {
-   "h": "bd025d9087",
-   "ts": "2026-12-15T11:05:00Z"
+  "alten:744000164852909": {
+   "h": "efcced3948",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "alten:744000164853421": {
+   "h": "1b95d92762",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "alten:744000164853789": {
+   "h": "3c96019e4c",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "alten:744000164853810": {
+   "h": "5fa7fcf1c7",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "alten:744000164854299": {
+   "h": "2662f049ad",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "alten:744000164855589": {
+   "h": "dc3cf457c2",
+   "ts": "2026-12-31T00:10:35Z"
   },
   "alten:744000164984259": {
    "h": "1fbe249643",
@@ -631,10 +645,6 @@
    "h": "b4b8b81a2b",
    "ts": "2026-12-15T11:05:00Z"
   },
-  "alten:744000166518329": {
-   "h": "46f87acd8d",
-   "ts": "2026-12-15T11:05:00Z"
-  },
   "alten:744000166660369": {
    "h": "20aa2ac5b5",
    "ts": "2026-12-15T11:05:00Z"
@@ -703,10 +713,6 @@
    "h": "f66c72f740",
    "ts": "2026-12-15T11:05:00Z"
   },
-  "alten:744000166994198": {
-   "h": "cc7019e92e",
-   "ts": "2026-12-15T11:05:00Z"
-  },
   "alten:744000167098745": {
    "h": "5f55bcb319",
    "ts": "2026-12-15T11:05:00Z"
@@ -719,10 +725,6 @@
    "h": "7844d9452a",
    "ts": "2026-12-15T11:05:00Z"
   },
-  "alten:744000167108885": {
-   "h": "64c33883dd",
-   "ts": "2026-12-15T11:05:00Z"
-  },
   "alten:744000167109760": {
    "h": "4e1bcdecb9",
    "ts": "2026-12-15T11:05:00Z"
@@ -730,14 +732,6 @@
   "alten:744000167125450": {
    "h": "27ee440715",
    "ts": "2026-12-15T11:05:00Z"
-  },
-  "alten:744000167213409": {
-   "h": "19906ed966",
-   "ts": "2026-12-15T13:43:29Z"
-  },
-  "alten:744000167214019": {
-   "h": "7c6d5a0338",
-   "ts": "2026-12-15T13:43:29Z"
   },
   "alten:744000167215672": {
    "h": "f8e2f293ac",
@@ -773,10 +767,6 @@
   },
   "alten:744000167447009": {
    "h": "37daa0fb28",
-   "ts": "2026-12-16T15:54:39Z"
-  },
-  "alten:744000167450725": {
-   "h": "afbb81bd74",
    "ts": "2026-12-16T15:54:39Z"
   },
   "alten:744000167476396": {
@@ -4263,10 +4253,6 @@
    "h": "1f12c16f93",
    "ts": "2026-12-24T22:01:37Z"
   },
-  "mks:Associate-Laboratory-Analyst--Chemical-Manufacturing_R23489": {
-   "h": "6f990a4873",
-   "ts": "2026-12-20T17:54:22Z"
-  },
   "mks:Associate-Marketing-Communications-Student_R20654": {
    "h": "874403eba3",
    "ts": "2026-12-20T17:54:22Z"
@@ -4321,10 +4307,6 @@
   },
   "mks:Chef-d-quipe-h-f_R23043": {
    "h": "f38126dee8",
-   "ts": "2026-12-20T17:54:22Z"
-  },
-  "mks:Chemist--Raw-Material-Qualification_R24723": {
-   "h": "857e23dbfc",
    "ts": "2026-12-20T17:54:22Z"
   },
   "mks:Contrleur-qualit-h-f_R23169": {
@@ -4487,10 +4469,6 @@
    "h": "444964fd99",
    "ts": "2026-12-29T18:04:30Z"
   },
-  "mks:Principal-Architect---SAP-Basis_R20878": {
-   "h": "b5315bbd9c",
-   "ts": "2026-12-20T17:54:22Z"
-  },
   "mks:Principal-Cost-Accountant_R23435": {
    "h": "c1fcd8823f",
    "ts": "2026-12-20T17:54:22Z"
@@ -4569,10 +4547,6 @@
   },
   "mks:Service-Techniker--m-w-d--fr-Reparatur-und-Rekalibrierung--R-R--im-Innendienst_R24467": {
    "h": "b9db1fe320",
-   "ts": "2026-12-20T17:54:22Z"
-  },
-  "mks:Site-Operations-Leader---Bangalore-Center_R22692": {
-   "h": "d705a57ae0",
    "ts": "2026-12-20T17:54:22Z"
   },
   "mks:Sr-Business-Systems-Analyst--SAP-FICO_R24157": {
@@ -4971,13 +4945,37 @@
    "h": "2fd687b016",
    "ts": "2026-12-27T16:34:08Z"
   },
+  "valeo:Logistics-Trainee-Apprentice-VIE_REQ2026084592": {
+   "h": "2fd687b016",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "valeo:Logistics-Trainee-Apprentice-VIE_REQ2026084593": {
+   "h": "2fd687b016",
+   "ts": "2026-12-31T00:10:35Z"
+  },
   "valeo:Maintenance-Trainee-Apprentice-VIE_REQ2026079830": {
    "h": "dccd228613",
    "ts": "2026-12-27T16:34:08Z"
   },
+  "valeo:Maintenance-Trainee-Apprentice-VIE_REQ2026084597": {
+   "h": "dccd228613",
+   "ts": "2026-12-31T00:10:35Z"
+  },
   "valeo:Manager---SQA_REQ2026080802-1": {
    "h": "16372eefb6",
    "ts": "2026-12-27T16:34:08Z"
+  },
+  "valeo:Manufacturing-Trainee-Apprentice-VIE_REQ2026084453": {
+   "h": "e1fe68b1c9",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "valeo:Manufacturing-Trainee-Apprentice-VIE_REQ2026084719": {
+   "h": "e1fe68b1c9",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "valeo:Manufacturing-Trainee-Apprentice-VIE_REQ2026084899": {
+   "h": "e1fe68b1c9",
+   "ts": "2026-12-31T00:10:35Z"
   },
   "valeo:Material-Handler_REQ2024045200": {
    "h": "a89bb27f54",
@@ -5015,12 +5013,20 @@
    "h": "f76666e59d",
    "ts": "2026-12-27T16:34:08Z"
   },
+  "valeo:Process-Trainee-Apprentice-VIE_REQ2026084451": {
+   "h": "0f2367348d",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "valeo:Process-Trainee-Apprentice-VIE_REQ2026085004": {
+   "h": "0f2367348d",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "valeo:Process-Trainee-Apprentice-VIE_REQ2026085006": {
+   "h": "0f2367348d",
+   "ts": "2026-12-31T00:10:35Z"
+  },
   "valeo:Product-Technical-Leader_REQ2026072662": {
    "h": "77b60d1585",
-   "ts": "2026-12-27T16:34:08Z"
-  },
-  "valeo:Project-Buyer---M-F-D_REQ2026082935-1": {
-   "h": "704ec13d83",
    "ts": "2026-12-27T16:34:08Z"
   },
   "valeo:Project-Buyer_REQ2026082894": {
@@ -5055,6 +5061,10 @@
    "h": "7f7d2fb00e",
    "ts": "2026-12-27T16:34:08Z"
   },
+  "valeo:Purchasing-Trainee-Apprentice-VIE_REQ2026084843": {
+   "h": "7f7d2fb00e",
+   "ts": "2026-12-31T00:10:35Z"
+  },
   "valeo:Quality-PTM_REQ2025063255": {
    "h": "77a4851a9d",
    "ts": "2026-12-27T16:34:08Z"
@@ -5071,6 +5081,10 @@
    "h": "1c1c1a49c9",
    "ts": "2026-12-27T16:34:08Z"
   },
+  "valeo:Quality-Trainee-Apprentice-VIE_REQ2026085007": {
+   "h": "1c1c1a49c9",
+   "ts": "2026-12-31T00:10:35Z"
+  },
   "valeo:R-D-DSIS-Operations-Engineer_REQ2024030447": {
    "h": "5d990b9c16",
    "ts": "2026-12-27T16:34:08Z"
@@ -5078,6 +5092,10 @@
   "valeo:R-D-Director---Data-Center---BESS_REQ2026081495": {
    "h": "fd874f22a7",
    "ts": "2026-12-27T16:34:08Z"
+  },
+  "valeo:R-D-Trainee-Apprentice-VIE-1_REQ2026084956": {
+   "h": "6d7d28e944",
+   "ts": "2026-12-31T00:10:35Z"
   },
   "valeo:R-D-Trainee-Apprentice-VIE_REQ2026079998": {
    "h": "a6a3f78980",
@@ -5131,13 +5149,29 @@
    "h": "24e70620b2",
    "ts": "2026-12-27T16:34:08Z"
   },
-  "valeo:Sr-Manager---Projects_REQ2026080580": {
-   "h": "337bde6bb8",
-   "ts": "2026-12-27T16:34:08Z"
+  "valeo:Stage---Dveloppeur-mobile-Unity---C-_REQ2026082997": {
+   "h": "7abaf63f4f",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "valeo:Stage---Ingnieur-Quantum-Computing--F-H-_REQ2026083587": {
+   "h": "9b7bfc601d",
+   "ts": "2026-12-31T00:10:35Z"
   },
   "valeo:Stage-Administratif-dans-le-domaine-de-la-finance-H-F_REQ2025066289": {
    "h": "38e0d9fe35",
    "ts": "2026-12-27T16:34:08Z"
+  },
+  "valeo:Stage-Assemblage-HV-Qualit_REQ2026082055": {
+   "h": "78f525d250",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "valeo:Stage-Ingnieur-Dveloppement-Produit_REQ2026082260": {
+   "h": "5186b292e0",
+   "ts": "2026-12-31T00:10:35Z"
+  },
+  "valeo:Stage-amlioration-continue-et-systme-de-production_REQ2026083292": {
+   "h": "653d07f4c6",
+   "ts": "2026-12-31T00:10:35Z"
   },
   "valeo:Stage-amlioration-continue_REQ2026083638": {
    "h": "7d4f989def",
@@ -5360,5 +5394,5 @@
    "ts": "2026-12-15T11:05:00Z"
   }
  },
- "saved_at": "2026-12-30T18:44:18Z"
+ "saved_at": "2026-12-31T00:10:35Z"
 }

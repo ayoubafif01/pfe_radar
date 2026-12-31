@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:34:08Z",
+ "generated_at": "2026-12-31T00:10:35Z",
  "offers": [
   {
    "closed_at": null,
@@ -629,6 +629,28 @@
    ],
    "title": "Physical Security Engineer - internship",
    "url": "https://cadence.wd1.myworkdayjobs.com/fr-FR/External_Careers/job/CESSON-SEVIGNE-01/Physical-Security-Engineer---internship_R57298",
+   "y2027": false
+  },
+  {
+   "closed_at": null,
+   "company": "Valeo",
+   "contract": "Full time",
+   "defense": "no",
+   "first_seen": "2026-12-31T00:10:35Z",
+   "fp": "d3cbb33d8b2fb743",
+   "id": "valeo:Stage---Design-mcatronique-et-thermique-pour-un-nouveau-module-de-puissance_REQ2026081697",
+   "location": "Créteil",
+   "notified_at": null,
+   "published": "2026-12-01T00:10:35Z",
+   "score": 4,
+   "snippet": "Valeo is a tech global company, designing breakthrough solutions to reinvent the mobility. We are an automotive supplier partner to automakers and new mobility actors worldwide. Our vision? Invent a greener and more secured mobility, thanks to solutions focusing on intuitive driving and reducing CO2 emissions. We are l…",
+   "source": "valeo",
+   "tags": [
+    "hardware",
+    "robotique"
+   ],
+   "title": "Stage - Design mécatronique et thermique pour un nouveau module de puissance",
+   "url": "https://valeo.wd3.myworkdayjobs.com/fr-FR/valeo_jobs/job/Crteil/Stage---Design-mcatronique-et-thermique-pour-un-nouveau-module-de-puissance_REQ2026081697",
    "y2027": false
   },
   {
