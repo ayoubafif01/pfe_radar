@@ -252,7 +252,7 @@
    "y2027": true
   },
   {
-   "closed_at": null,
+   "closed_at": "2027-01-01T02:01:44Z",
    "company": "Institut Mines-Télécom",
    "contract": "internship IMT Nord Europe",
    "defense": "no",
@@ -344,7 +344,7 @@
    "y2027": true
   },
   {
-   "closed_at": null,
+   "closed_at": "2027-01-01T02:01:44Z",
    "company": "Institut Mines-Télécom",
    "contract": "fulltime_fixed_term Télécom Paris",
    "defense": "no",
